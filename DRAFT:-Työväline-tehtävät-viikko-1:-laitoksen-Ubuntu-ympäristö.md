@@ -258,7 +258,7 @@ Testaa lähettämällä postia osoitteeseen, jonka ohjasit toiseen osoitteeseen.
 
 Laita testikotisivu internetiin: http://cs.helsinki.fi/u/tunnus (korvaa tunnus omallasi). Ks. [laitoksen ohjeet](http://www.cs.helsinki.fi/tietotekniikka/kotisivu-laitoksen-palvelimella) (mutta älä noudata niitä).
 
-1. Tee **cs**-kotihakemistoosi(#kotihakemistot) uusi hakemisto `public_html`.
+1. Tee [**cs**-kotihakemistoosi](#kotihakemistot) uusi hakemisto `public_html`.
 2. Tee sinne tiedosto `index.html`, jonka sisältö on aluksi `moikka moi` tms.
 3. Aseta **cs-kotihakemiston**, *public_html*:n ja *index.html*:n oikeudet niin, että menemällä selaimella osoitteeseen http://cs.helsinki.fi/u/tunnus näet tiedoston index.html sisällön.
 4. Periaate: tiedostoille oikeudet `go+r`, hakemistoille `go+x`.
@@ -281,7 +281,7 @@ drwx--x--x 52 tunnus tkol    4096 elo   25 21:59 ..
 
 # [plan]
 
-Luo cs-kotihakemistoosi(#kotihakemistot) `.plan`-tiedosto (huom. piste) haluamallasi tekstieditorilla tai vaikka komennolla echo, jonka tulostuksen ohjaat tiedostoon [uudelleenohjaus-operaattorilla >](http://en.wikipedia.org/wiki/Redirection_(computing)). Laita tiedostoon MAAILMANVALLOITUSSUUNNITELMASI.
+Luo [cs-kotihakemistoosi](#kotihakemistot) `.plan`-tiedosto (huom. piste) haluamallasi tekstieditorilla tai vaikka komennolla echo, jonka tulostuksen ohjaat tiedostoon [uudelleenohjaus-operaattorilla >](http://en.wikipedia.org/wiki/Redirection_(computing)). Laita tiedostoon MAAILMANVALLOITUSSUUNNITELMASI.
 
 Komenna `cat .plan`, tulostaa (näytölle) tiedoston sisällön. Komenna `chmod a+r .plan` ja `finger tunnus` (korvaa omalla käyttäjätunnuksellasi). Pitäisi näkyä maailmanvalloitussuunnitelmasi.
 
