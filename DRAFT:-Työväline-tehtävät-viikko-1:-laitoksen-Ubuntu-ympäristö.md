@@ -149,14 +149,14 @@ Bonus: Mikä on ohpe-kurssin toivoma Java-koodin sarkainleveys (tab width)?
 
 Mainio tekstipohjainen tekstieditori pieniin muokkauksiin on [nano](http://www.nano-editor.org/). Kokeile sitä luomalla tiedosto `Moi.java`, jonka sisältönä on seuraava [hello world](http://www.roesler-ac.de/wolfram/hello.htm) -lokalisointi:
 
-```
+```Java
 public class Moi {
 
- public static void main(String[] args) {
+    public static void main(String[] args) {
 
-   System.out.println("Moi Kumpula!");
+        System.out.println("Moi Kumpula!");
 
- }
+    }
 
 }
 ```
