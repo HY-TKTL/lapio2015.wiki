@@ -1,1 +1,1 @@
-Welcome to the lapio2014 wiki!
+Kurssisivu: http://blogs.helsinki.fi/tyovaline-2014/
