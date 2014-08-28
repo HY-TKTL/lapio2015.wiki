@@ -84,13 +84,11 @@ Avaa toinen pääte. Ota tekstipohjainen etäyhteys palvelimelle shell: `ssh she
 
 Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
 
-> Laitoksen Ubuntuilla salasanaasi ei kysytä kun olet kerran kirjautunut koneelle, koska [KERBEROS](http://www.cs.helsinki.fi/en/compfac/single-sign-linux-authentication) hoitaa homman.
-
 *Jatkossa tulee lisää ssh-etäyhteystehtäviä..*
 
 *Laitoksella on kolme opiskelijoiden yleiskäyttöön tarkoitettua etä-ssh-linux-palvelinta: melkki, melkinpaasi ja melkinkari (.cs.helsinki.fi). Periaatteessa shell.cs.helsinki.fi saisi ohjata näistä vähiten ruuhkaiseen, mutta nykyisellään se ohjaa aina melkinpaasiin.*
 
-*HUOM! Etäpalvelimilla on eri kotihakemisto kuin mikroluokkien tietokoneilla.*
+> HUOM! Etäpalvelimilla on eri kotihakemisto kuin mikroluokkien tietokoneilla.
 
 # [kotihakemistot]
 
