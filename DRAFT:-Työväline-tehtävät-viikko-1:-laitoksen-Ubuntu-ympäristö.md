@@ -123,7 +123,7 @@ Kirjaudu sisään laitoksen tunnuksilla. Kirjautuminen saattaa kestää useita m
 
 Lisää pääte/Terminal Unity-käynnistimeksi (vasemman reunan pikakuvakkeeksi). [Ohjeet](https://help.ubuntu.com/12.04/ubuntu-help/shell-apps-favorites.html). 
 
-Lisää satunnaisiin windows-tarpeisiin kätevä etäwindows käynnistimeksi. Komento on laitoksen koneilla `windows`, omalla koneella edellisessä tehtävässä mainittu rdesktop-loitsu.
+Lisää satunnaisiin windows-tarpeisiin kätevä etäwindows käynnistimeksi. 
 
 Uusissa Ubuntuissa omien käynnistimien tekeminen on [ihanan (tai siis järjettömän) vaikeaa](https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles). Laitoksella toimii  suoraan lopussa kerrottu gnome-desktop-item-edit -komento. Huom. luomasi käynnistin menee työpöydälle, josta se pitää vielä lisätä Unity-käynnistimeksi.
 
