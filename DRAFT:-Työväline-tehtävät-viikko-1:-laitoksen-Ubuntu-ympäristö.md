@@ -94,7 +94,7 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 
 Käytössäsi on kaksi eri kotihakemistoa. 
 
-- Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla) polussa TODO: tarkista polku
+- Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla)
 - CSFS (CS) kotihakemisto (Laitoksen Linux-palvelimet) polussa `/home/tktl-csfs/fs2/home/*kayttajatunnus*`
 
 > Joillakin CSFS kotihakemisto saattaa sijaita myös polussa `/home/tktl-csfs/fs/home/*kayttajatunnus*`
