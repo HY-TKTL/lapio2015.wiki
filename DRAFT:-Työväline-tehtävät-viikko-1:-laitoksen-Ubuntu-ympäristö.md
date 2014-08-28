@@ -99,7 +99,7 @@ Käytössäsi on kaksi eri kotihakemistoa.
 
 > Joillakin CSFS kotihakemisto saattaa sijaita myös polussa `/home/tktl-csfs/fs/home/*kayttajatunnus*`
 
-Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s .........`
+Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s ......... ...`
 
 Tutustu ln-komennon ohjeeseen komentamalla `man ln` ja selvitä kuinka symbolinen linkki luodaan. 
 
