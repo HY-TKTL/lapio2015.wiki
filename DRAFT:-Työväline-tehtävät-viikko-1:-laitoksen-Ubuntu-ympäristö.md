@@ -107,9 +107,9 @@ Tutustu ln-komennon ohjeeseen komentamalla `man ln` ja selvitä kuinka symboline
 
 Ota etäyhteys laitoksen Windows-etäpalvelimeen (winserver.cs.helsinki.fi).
 
-Laitoksen koneilla: kirjoita päätteeseen `windows`. Laitoksen [ohjesivu](http://www.cs.helsinki.fi/tietotekniikka/windows-et-k-ytt-palvelin).
+Laitoksen [ohjesivu](http://www.cs.helsinki.fi/tietotekniikka/windows-et-k-ytt-palvelin).
 
-Omalla Ubuntulla esim. seuraava (toimii toki myös laitoksella):
+Ubuntulla esim. seuraava:
 
 `rdesktop -D -g workarea -xp -d TKTL -u tunnus winserver.cs.helsinki.fi`
 
@@ -200,7 +200,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 
 **OBS!** Laitoksen koneilla joudut vielä lisäämään kotihakemistoosi tiedoston .bashrc (huomaa piste) ja sinne seuraavan oletus-ubuntussa valmiiksi olevan rivin (huomaa piste rivin alussa): `. ~/.bash_aliases`
 
-**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää laitoksella lisätä vielä kotihakemistoon tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bashrc"`
+**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää CSFS-kotihakemistoon lisätä vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bashrc"`
 
 > Lisää tietoa yllä OBS-sivutusta aiheesta (login- ja non-login-shell).
 > 
@@ -250,7 +250,7 @@ Testaa lähettämällä postia osoitteeseen, jonka ohjasit toiseen osoitteeseen.
 
 2. Tee `.bash_aliases` -tiedostoon alias irc, joka ottaa laitokselle (melkki.cs.helsinki.fi) ssh-yhteyden ja ajaa suoraan komennon `screen -dr`. ssh-komento vaatii parametrin `-t`, jotta se suostuu avaamaan screenin "pseudo-tty":lle (ks. man ssh).
 
-3. Tämä suorastaan huutaa vastakappaletta laitoksen päähän! Lisää koneelle, jossa irk-skriinisi on päällä (melkki.cs.helsinki.fi) cron-rivi, joka käynnistää irk-skriinin automaattisesti aina uudelleenkäynnistyksen (reboot) yhteydessä. Screen-komento vaatii hieman [taikaoptioita](http://linux.fi/wiki/Screen), jotta se suostuu käynnistymään päättömänä, eli cronin käynnistämänä.
+> BONUS: Tämä suorastaan huutaa vastakappaletta laitoksen päähän! Lisää koneelle, jossa irk-skriinisi on päällä (melkki.cs.helsinki.fi) cron-rivi, joka käynnistää irk-skriinin automaattisesti aina uudelleenkäynnistyksen (reboot) yhteydessä. Screen-komento vaatii hieman [taikaoptioita](http://linux.fi/wiki/Screen), jotta se suostuu käynnistymään päättömänä, eli cronin käynnistämänä.
 
 **Ps.** poista cron-rivi, jos et irkkaa. Tehtävä ei varsinaisesti pakota irkkaamaan, mutta tehtävästä on hyötyä lähinnä irkkaajille :)
 
