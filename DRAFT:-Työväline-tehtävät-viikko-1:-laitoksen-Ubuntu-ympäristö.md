@@ -97,7 +97,9 @@ Käytössäsi on kaksi eri kotihakemistoa.
 - Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla) polussa TODO: tarkista polku
 - CSFS (CS) kotihakemisto (Laitoksen Linux-palvelimet) polussa `/home/tktl-csfs/fs2/home/*kayttajatunnus*`
 
-Luo Helsingin yliopiston kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s .........`
+> Joillakin CSFS kotihakemisto saattaa sijaita myös polussa `/home/tktl-csfs/fs/home/*kayttajatunnus*`
+
+Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s .........`
 
 Tutustu ln-komennon ohjeeseen komentamalla `man ln` ja selvitä kuinka symbolinen linkki luodaan. 
 
