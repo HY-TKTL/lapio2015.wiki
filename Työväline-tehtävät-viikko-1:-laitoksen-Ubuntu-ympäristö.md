@@ -204,7 +204,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 
 **OBS!** Laitoksen koneilla joudut vielä lisäämään kotihakemistoosi tiedoston .bashrc (huomaa piste) ja sinne seuraavan oletus-ubuntussa valmiiksi olevan rivin (huomaa piste rivin alussa): `. ~/.bash_aliases`
 
-**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää CSFS-kotihakemistoon lisätä .bash_aliases ja lisäksi vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bashrc"`
+**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää CSFS-kotihakemistoon lisätä .bash_aliases ja lisäksi vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bash_aliases"`
 
 > Lisää tietoa yllä OBS-sivutusta aiheesta (login- ja non-login-shell).
 > 
@@ -287,7 +287,7 @@ drwx--x--x 52 tunnus tkol    4096 elo   25 21:59 ..
 
 Luo [cs-kotihakemistoosi](#kotihakemistot) `.plan`-tiedosto (huom. piste) haluamallasi tekstieditorilla tai vaikka komennolla echo, jonka tulostuksen ohjaat tiedostoon [uudelleenohjaus-operaattorilla >](http://en.wikipedia.org/wiki/Redirection_(computing)). Laita tiedostoon MAAILMANVALLOITUSSUUNNITELMASI.
 
-Komenna `cat .plan`, tulostaa (näytölle) tiedoston sisällön. Komenna `chmod a+r .plan` ja `finger tunnus` (korvaa omalla käyttäjätunnuksellasi). Pitäisi näkyä maailmanvalloitussuunnitelmasi.
+Komenna ssh-palvelimella `cat .plan`, tulostaa (näytölle) tiedoston sisällön. Komenna `chmod a+r .plan` ja `finger tunnus` (korvaa omalla käyttäjätunnuksellasi). Pitäisi näkyä maailmanvalloitussuunnitelmasi.
 
 Voit myös urkkia vieressä istuvien maailmanvalloitussuunnitelmia fingerillä. Kysy käyttäjätunnusta ja koklaa. Tämä toimii vasta kun edellisessä [public_html](#public_html) -tehtävässä on lisätty kotihakemistoon `a+x` -oikeudet.
 
