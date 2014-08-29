@@ -10,6 +10,10 @@ Tehtävät on numeroinnin sijaan nimetty [näin], jolloin niihin voi yksikäsitt
 
 Boottaa kone Ubuntuun, jos se on Windowsissa. Tai laita kone päälle jos ei ole.
 
+# [emo]
+
+http://emo-2014.herokuapp.com/
+
 # [ktunnus]
 
 Aktivoi käyttäjätunnuksesi :)
