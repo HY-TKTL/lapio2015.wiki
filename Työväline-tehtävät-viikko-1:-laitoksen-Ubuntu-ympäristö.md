@@ -196,7 +196,7 @@ Tee seuraavat aliakset (apukomennot). Ks. `help alias` tai internetistä. Esim. 
 
 # [alias-2]
 
-Tallenna kaikki aliakset kotihakemistoosi tiedostoon .bash_aliases (huomaa piste alussa). Komento `alias` listaa nykyiset aliakset, niin voit kopioida. Tallennetut aliakset toimivat jatkossa kaikissa päätteissä joita käytät. Joudut kuitenkin määrittämään asetukset erikseen laitoksen ssh palvelimille.
+Tallenna kaikki aliakset ad-kotihakemistoosi tiedostoon .bash_aliases (huomaa piste alussa). Komento `alias` listaa nykyiset aliakset, niin voit kopioida. Tallennetut aliakset toimivat jatkossa kaikissa päätteissä joita käytät. Joudut kuitenkin määrittämään asetukset erikseen laitoksen ssh palvelimille.
 
 Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh nano`.
 
@@ -204,7 +204,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 
 **OBS!** Laitoksen koneilla joudut vielä lisäämään kotihakemistoosi tiedoston .bashrc (huomaa piste) ja sinne seuraavan oletus-ubuntussa valmiiksi olevan rivin (huomaa piste rivin alussa): `. ~/.bash_aliases`
 
-**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää CSFS-kotihakemistoon lisätä vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bashrc"`
+**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää CSFS-kotihakemistoon lisätä .bash_aliases ja lisäksi vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bashrc"`
 
 > Lisää tietoa yllä OBS-sivutusta aiheesta (login- ja non-login-shell).
 > 
