@@ -16,9 +16,7 @@ HTML5:n tärkeät uutuudet ([lyhyesti](http://en.wikipedia.org/wiki/HTML5#Differ
 - Uudet [rakenne-elementit](http://diveintohtml5.info/semantics.html#new-elements): section article aside nav. Ei enää [divejä](http://en.wikipedia.org/wiki/Span_and_div)!
 - Uudet multimedia- ja grafiikkaelementit: [video](http://en.wikipedia.org/wiki/HTML5_video) audio canvas svg.
 - [Tyhjät elementit](http://www.w3.org/TR/html-markup/syntax.html#void-element) saavat sisältää tai olla sisältämättä "/" ennen ">":
-
     `<img src="kissahevonen.jpg" alt="kissa vai hevonen?" />`
-
     Mutta niille ei saa laittaa lopputagia: `</img>`.
 
 ### Materiaalia
