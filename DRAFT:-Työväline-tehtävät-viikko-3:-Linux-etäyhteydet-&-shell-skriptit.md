@@ -56,9 +56,7 @@ Ohjelmien kysymä protokolla on sftp.
 Asenna jokin näistä (riippuen käyttöjärjestelmästäsi) ja ota yhteys laitokselle (shell.cs.helsinki.fi).
 
 > Jos teet tehtävää laitoksen Ubuntulla, on kaksi vaihtoehtoa:
-
 > - Tiedostoselaimessa (esim. se kansion kuva vasemmalla navigaatiossa laitoksen koneella) valitse File -> Connect to server
-
 > - Suorita tehtävä Windowsilla, esim. etäwindowsilla.
 
 # [ssh-verkkolevy]
