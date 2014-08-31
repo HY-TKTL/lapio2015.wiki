@@ -84,7 +84,7 @@ Lisää eka.html:ään h1-otsikko, toinen tekstikappale ja tekstikappaleet p-ele
 
 Sisennä HTML-koodi. Tietojenkäsittelijän pitää aina sisentää, ihan kaikki! Eli näin:
 
-```
+```html
 <html>
 
         <head>
@@ -157,7 +157,7 @@ Mutta! Molemmista löytyy haku (advanced search) [Creative Commons](http://creat
 
 Lisää eka.html:n head-elementin sisään seuraava style-elementti (oikein sisennettynä):
 
-```
+```html
 <style type="text/css">
 
 body {
@@ -195,7 +195,7 @@ Nyt seuraa HTML5:n isoimpia uutuuksia. Rakennetta (dokumenttitasoja) ei enää t
 
 Sivullasi pitäisi olla ennestään ainakin yksi h1- ja h2-otsikko. Lisää sivulle section-elementtejä siten, että sivun otsikko on suoraan bodyn alla, mahdolliset loput h1-otsikot on yhden section-elementin sisällä, h2-otsikot kahden section-elementin sisällä j n e . Muista taas sisentää. Siis näin:
 
-```
+```html
 <h1>DOGEN MAAILMANVALLOITUSSIVU</h1>
 
 <section>
@@ -322,7 +322,7 @@ Ps. oikeasti jos haluat hakea http-sivuja komentorivillä, käytä [curlia](http
 
 Lisää eka.html:n alkuun (body-elementin ensimmäiseksi sisällöksi) nav-elementti ("navigaatiopalkki"), ja sen sisällöksi linkit (a-elementit) sivuston muille sivuille (eka.html, toka.html). Eli näin:
 
-```
+```html
 <nav>
 
         <a ...>Eka sivu</a>
@@ -377,7 +377,7 @@ Teemme ovelan [CSS-tempun](http://www.mstudiostalk.com/2008/03/11/pure-css-to-di
 
 3. Lopuksi lisää tyylit.css:ään CSS-valitsimet, jotka täsmäävät kaikkiin (a-)elementteihin, joiden class-attribuutti on sama kuin body-elementin id-attribuutti
 
-    ```
+    ```css
    #eka .eka, ... {
 
         ... (tähän niitä korostuksia, ainakin lihavointi)
@@ -393,7 +393,7 @@ Käyttöliittymäopit sanovat myös, että valittu navigaatiolinkki ei saa olla 
 
 Kopioi seuraava valmis+toimiva JavaScript-koodi sivustollesi [sinne minne se kuuluu](http://stackoverflow.com/questions/196702/where-to-place-javascript-in-a-html-file). Omaan .js-tiedostoon laittaminen on suositeltavaa.
 
-```
+```javascript
 document.addEventListener("DOMContentLoaded", function() {
 
         // dokumentin KAIKKI a-elementit
