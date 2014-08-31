@@ -119,7 +119,9 @@ Laita ääkköset toimimaan ja niin että itse tiedät mistä on kyse.
         tunnus@melkinkari:~/public_html$ file -i *
 
         eka.html:  text/html; charset=utf-8
+
     - ihana [curl](http://curl.haxx.se/) raportoi www-palvelimen ilmoittaman koodauksen (otsake Content-Type):
+
 
         `curl -I http://www.cs.helsinki.fi/u/tunnus/eka.html`
     - www-selain raportoi tunnistamansa merkistökoodauksen, ainakin Firefox: View > Character Encoding
