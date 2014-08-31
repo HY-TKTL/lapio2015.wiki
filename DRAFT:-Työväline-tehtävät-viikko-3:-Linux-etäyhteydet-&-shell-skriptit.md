@@ -139,11 +139,14 @@ Tarkistetaan & kerrataan että kotihakemistossasi on järkevät oikeudet.
     - ".." (viittaa yhtä hakemistotasoa ylöspäin, eli kotihakemistosi juureen)
     - public_html -hakemiston sisältämät tiedostot (kuten index.html)
 2. Tässä hyvät (turvalliset) oikeudet:
-    ```
+
+```
     drwx--x--x 122 kayttaja tkol     12288 Aug 31 18:00 .
+
     drwx--x--x 100 kayttaja tkol      4096 Sep 14 12:32 ..
+
     -rw-r--r--   1 kayttaja tkol      3091 Dec 28  2013 index.html
-   ``` 
+```
 3. Ks. `ls -la` komennon [tulkintaohje](http://catcode.com/teachmod/) (ensimmäiset neljä kappaletta).
 4. Ks. mihin ryhmään itse kuulut: komenna "id". uid on käyttäjätunnuksesi, gid oletusryhmäsi. Pääaineopiskelijoilla se on tkol (lyhenne laitoksen vanhasta nimestä "tietojenkäsittelyopin laitos"), sivuaineopiskelijoilla oman laitoksen lyhenne.
 5. Pohdi seuraavia.
