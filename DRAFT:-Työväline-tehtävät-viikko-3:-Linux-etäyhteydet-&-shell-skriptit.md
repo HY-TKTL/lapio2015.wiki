@@ -126,7 +126,7 @@ Eli siirrä SAMA tiedosto uudestaan! Kumpi oli nopeampi? Lisäksi: rsync osaa te
 
 # [rsync-hakemisto]
 
-Kopioi rsyncilla hakemisto (esim. ~/Documents) palvelimelle hakemistoon ~/bakup. Hakemiston kopiointi tapahtuu antamalla rsyncille käytännössä aina käytettävä parametri "-a". Ks. "man rsync" tai paras löytämäni tutoriaali vuodelta 2004.
+Kopioi rsyncilla hakemisto (esim. ~/Documents) palvelimelle hakemistoon ~/bakup. Hakemiston kopiointi tapahtuu antamalla rsyncille käytännössä aina käytettävä parametri `-a`. Ks. `man rsync` tai [paras löytämäni tutoriaali vuodelta 2004](http://www.enterprisenetworkingplanet.com/netos/article.php/10951_1573881_2/rsync-A-Backup-Strategy-for-Modern-Times.htm).
 
 Tavoite on, että ~/Documents on palvelimella hakemisto ~/bakup/Documents, ei niin että  ~/Documents -hakemiston sisältö on palvelimella hakemistossa ~/bakup!
 
