@@ -451,6 +451,7 @@ FFmpeg ja MEncoder osaavat myös kaiken mahdollisen muun videoiden prosessointii
 Ps. DVD:n rippauskseen ihana HandBrake!
 
 Tehtävät loppui. Ennen kuin huudat ohjaajan tarkastamaan tehtävät:
+
 1. [Tarkista sisennys](http://en.wikipedia.org/wiki/Indent_style). Tietojenkäsittelijä sisentää aina kaiken piste.
 2. [Validoi sivusi](http://html5.validator.nu/). Ponit eivät hyväksy epävalidia koodia.
 3. Tarkista käyttämiesi kuvien / videoiden **julkaisuluvat**! 
