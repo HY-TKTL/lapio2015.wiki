@@ -87,19 +87,16 @@ Sisennä HTML-koodi. Tietojenkäsittelijän pitää aina sisentää, ihan kaikki
 ```html
 <html>
 
-        <head>
+  <head>
+    <title>Mun sivu</title>
+  </head>
+  
+  <body>
+    <h1>…</h1>
 
-                <title>Mun sivu</title>
+    <p>…</p>
 
-        </head>
-
-        <body>
-
-                <h1>…</h1>
-
-                <p>…</p>
-
-                …
+    …
 ```
 
 # [html-doctype] 
@@ -161,21 +158,14 @@ Lisää eka.html:n head-elementin sisään seuraava style-elementti (oikein sise
 <style type="text/css">
 
 body {
-
-        font-family: Helvetica, Arial, sans-serif;
-
-        background-color: #efc;
-
-        margin-left: 4em;
-
-        margin-right: 20%;
-
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: #efc;
+  margin-left: 4em;
+  margin-right: 20%;
 }
 
 h1 {
-
-        border-bottom: thin solid gray;
-
+  border-bottom: thin solid gray;
 }
 
 </style>
@@ -199,21 +189,15 @@ Sivullasi pitäisi olla ennestään ainakin yksi h1- ja h2-otsikko. Lisää sivu
 <h1>DOGEN MAAILMANVALLOITUSSIVU</h1>
 
 <section>
+  <h2>…</h2>
+  …
 
-        <h2>…</h2>
+  <section>
+    <h3>…</h3>
+      …
+  </section>
 
-        …
-
-        <section>
-
-                <h3>…</h3>
-
-                …
-
-        </section>
-
-        … 
-
+  … 
 </section>
 ```
 
@@ -324,11 +308,8 @@ Lisää eka.html:n alkuun (body-elementin ensimmäiseksi sisällöksi) nav-eleme
 
 ```html
 <nav>
-
-        <a ...>Eka sivu</a>
-
-        <a ...>Toka sivu</a>
-
+  <a ...>Eka sivu</a>
+  <a ...>Toka sivu</a>
 </nav>
 ```
 
@@ -378,10 +359,8 @@ Teemme ovelan [CSS-tempun](http://www.mstudiostalk.com/2008/03/11/pure-css-to-di
 3. Lopuksi lisää tyylit.css:ään CSS-valitsimet, jotka täsmäävät kaikkiin (a-)elementteihin, joiden class-attribuutti on sama kuin body-elementin id-attribuutti
 
     ```css
-   #eka .eka, ... {
-
-        ... (tähän niitä korostuksia, ainakin lihavointi)
-
+    #eka .eka, ... {
+      ... (tähän niitä korostuksia, ainakin lihavointi)
     }
     ```
 
@@ -396,22 +375,16 @@ Kopioi seuraava valmis+toimiva JavaScript-koodi sivustollesi [sinne minne se kuu
 ```javascript
 document.addEventListener("DOMContentLoaded", function() {
 
-        // dokumentin KAIKKI a-elementit
+  // dokumentin KAIKKI a-elementit
+  linkit = document.getElementsByTagName("a");
 
-        linkit = document.getElementsByTagName("a");
+  for (var a = 0; a < linkit.length; a++) {
+    if (document.location.href.match(linkit[a].href)) {
 
-        for (var a = 0; a < linkit.length; a++) {
-
-                if (document.location.href.match(linkit[a].href)) {
-
-                        // a-elementti ilman href-attribuuttia on validi
-
-                        linkit[a].removeAttribute("href");
-
-                }
-
-        }
-
+      // a-elementti ilman href-attribuuttia on validi
+      linkit[a].removeAttribute("href");
+    }
+  }
 }, false);
 ```
 
