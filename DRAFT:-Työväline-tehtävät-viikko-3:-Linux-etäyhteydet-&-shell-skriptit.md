@@ -57,9 +57,9 @@ Asenna jokin näistä (riippuen käyttöjärjestelmästäsi) ja ota yhteys laito
 
 > Jos teet tehtävää laitoksen Ubuntulla, on kaksi vaihtoehtoa:
 
-    Tiedostoselaimessa (esim. se kansion kuva vasemmalla navigaatiossa laitoksen koneella) valitse File -> Connect to server
+   Tiedostoselaimessa (esim. se kansion kuva vasemmalla navigaatiossa laitoksen koneella) valitse File -> Connect to server
 
-    Suorita tehtävä Windowsilla, esim. etäwindowsilla.
+   Suorita tehtävä Windowsilla, esim. etäwindowsilla.
 
 # [ssh-verkkolevy]
 
