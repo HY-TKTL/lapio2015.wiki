@@ -38,7 +38,7 @@ Voit testata sivuja haluamallasi selaimella. Suosittelemme Chrome/Chromiumia tai
 
 Kopioi seuraava sivujesi rungoksi. Talleta kotihakemistosi public_html -hakemistoon nimellä eka.html. Käytä haluamaasi tekstieditoria, suositus on gedit.
 
-```
+```html
 <html>
 <head>
 <title>Mun sivu</title>
