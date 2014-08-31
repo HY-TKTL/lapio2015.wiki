@@ -94,6 +94,8 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 
 > HUOM! Etäpalvelimilla on eri kotihakemisto kuin mikroluokkien tietokoneilla.
 
+*[AD-kotihakemistoon](#kotihakemistot) pääsee tktl-pangolin.it.helsinki.fi palvelimelta* 
+
 # [kotihakemistot]
 
 Käytössäsi on kaksi eri kotihakemistoa. 
