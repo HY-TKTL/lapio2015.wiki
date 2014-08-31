@@ -24,11 +24,8 @@ HTML5:n tärkeät uutuudet ([lyhyesti](http://en.wikipedia.org/wiki/HTML5#Differ
 ### Materiaalia
 
 - [HTML Dogin](http://www.htmldog.com/) tutoriaalit (HTML ja CSS) ovat lupsakoita ja perusteellisia. Suositellaan selattavaksi sivuja tehdessä! Tutoriaaleissa tehdään XHTML-sivuja, mutta ne on helppo soveltaa HTML5-sivuiksi (korvaa alun pitkä DOCTYPE lyhyellä HTML5-doctypellä).
-
 - Erityisesti HTML5:n uudet ominaisuudet: [Dive into HTML5](http://diveintohtml5.info/), [HTML5 Doctor](http://html5doctor.com/).
-
 - W3-konsortion sivuilta löydät alkuperäiset, kattavat standardit: [HTML5](http://www.w3.org/TR/html5/) ja [CSS(3)](http://www.w3.org/TR/CSS/).
-
 - Validoi sivusi! [HTML5-validaattori](http://html5.validator.nu/) (myös [W3:n validaattori](http://validator.w3.org/) käy), [CSS-validaattori](http://jigsaw.w3.org/css-validator/).
 
 ### Huomiot
