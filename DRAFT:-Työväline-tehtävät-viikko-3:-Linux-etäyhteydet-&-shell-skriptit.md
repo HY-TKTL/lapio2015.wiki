@@ -341,7 +341,7 @@ Vinkkejä ja valmiita vastauksia.
     ```
 - Kokeile, mitä muuttujat sisältävät. Lisää thumb-skriptiisi rivi:
 
-    echo dir=$dir, base=$base, ext=$ext
+    `echo dir=$dir, base=$base, ext=$ext`
 
     ja käynnistä skripti parametrinaan jokin (eri hakemistossa oleva) kuvatiedosto.
 
