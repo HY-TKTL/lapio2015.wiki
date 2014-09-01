@@ -81,13 +81,13 @@ In the future there will be more ssh tasks. The previous directory listing comma
 You have two different home directories.
 
 - Helsinki University (AD) home directory (local/paja computers)
-- CSFS (CS) home directory (Departments Linux-servers) is located in `/home/tktl-csfs/fs2/home/usernamehere`
+- CSFS (CS) home directory (Departments Linux-servers) is located at `/home/tktl-csfs/fs2/home/usernamehere`
 
-> Your CSFS home directory might be located at `/home/tktl-csfs/fs/home/usernamehere`
+> Your CSFS home directory might also be located at `/home/tktl-csfs/fs/home/usernamehere`
 
 Make a [symbolic link](http://en.wikipedia.org/wiki/Symbolic_link) in your AD home directory which points to your CSFS home directory. `ln -s ........ .......`
 
-Check out ln commands manual by typing `man ln` ja find out how to create a symbolic link.
+Check out ln command manual by typing `man ln` ja find out how to create a symbolic link.
 
 # [rdesktop]
 
