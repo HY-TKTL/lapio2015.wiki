@@ -1,5 +1,3 @@
-Työväline 2013 exercises 1/4
-
 Advanced-computer-tools exercises week 1: Department's Ubuntu environment
 
 Welcome! This document holds the first week's exercises. They're best to be done at paja (hands-on lab). It's also best to do them with department's computers, as with your own computer some tasks are different. But if you have the latest Ubuntu on your own computer, it's ok enough.
