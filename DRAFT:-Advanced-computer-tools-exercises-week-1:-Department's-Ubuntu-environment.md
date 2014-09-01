@@ -103,7 +103,7 @@ Do a remote connection to a remote server installation of Windows ([winserver.cs
 
 Add Terminal as Unity launcher (the left edge of screen). [Instructions](https://help.ubuntu.com/12.04/ubuntu-help/shell-apps-favorites.html).
 
-Also add the useful Remote Windows as a launcher. On cs computers, you can use the "windows" command.
+Also add the useful Remote Windows as a launcher. 
 
 Later Ubuntu releases made adding custom launchers [a wonderful (and therefore irrational) difficult experience](https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles)  (left as Google translated). On cs, the gnome-desktop-item-edit command from the link works as such. NB. created launcher (.desktop file) goes to the desktop, where it still needs to be added as Unity launcher.
 
