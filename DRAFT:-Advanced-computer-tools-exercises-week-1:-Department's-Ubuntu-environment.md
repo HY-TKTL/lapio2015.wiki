@@ -1,5 +1,3 @@
-Advanced-computer-tools exercises week 1: Department's Ubuntu environment
-
 Welcome! This document holds the first week's exercises. They're best to be done at paja (hands-on lab). It's also best to do them with department's computers, as with your own computer some tasks are different. But if you have the latest Ubuntu on your own computer, it's ok enough.
 
 In paja, the paja instructor marks the exercises as done (when you have done them) and helps you with them. So even if you do the exercises at home, you have to come and show them at paja.
