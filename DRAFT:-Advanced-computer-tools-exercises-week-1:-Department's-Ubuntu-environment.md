@@ -59,7 +59,7 @@ For all the commands, you get help with `man command` or `help command`.
 Man is a browser for manual pages. It displays odd [groff-formatted](http://en.wikipedia.org/wiki/Man_page) text files. Man has same navigation commands as [less](http://en.wikipedia.org/wiki/Less_(Unix)), most important of which are:
 
 | key | function |
-| === | ======== |
+| --- | -------- |
 | Down/Up | scroll down / up |
 | PageDown/PageUp | scroll down / up page at a time |
 | < > | go to the beginning / end |
