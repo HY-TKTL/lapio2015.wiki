@@ -8,7 +8,7 @@ In paja, the paja instructor marks the exercises as done (when you have done the
 
 Help is available on the Internet. In particular, department's  [IT pages](https://www.cs.helsinki.fi/en/compfac) are useful.
 
-Instead of numbering, tasks are named [like-this]. This way they can be unambiguously referred to and searched via web browser's search tool (ctrl-f).
+Instead of numbering, tasks are named [like-this]. This way they can be unambiguously referred to and searched via web browser's search tool (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
 # [ubuntu]
 
