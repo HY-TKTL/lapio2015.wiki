@@ -216,6 +216,15 @@ Below are brief instructions, official help pages have lengthier guides ([univer
 
 Test by sending e-mail to the address, which you redirected to another address.
 
+#[ssh-irc]
+
+This exercise does not actually force you to use IRC, but it’s mainly useful to people who do :)
+
+1. Set up Screen and Irssi. It’s easiest to follow the instructions in [fuksiwiki](http://fuksiwiki.tko-aly.fi/IRC-ohjeet), so maybe ask a Finnish friend or one of the paja-tutors to help you out. There is also a more [advanced tutorial](http://quadpoint.org/articles/irssi/). No need to really start using IRC though.
+2. On your home computer, create an alias irc (or anything you like) in your .bash_aliases. This should automatically connect to the department (melkki.cs.helsinki.fi) via ssh, and run the command `screen -dr`. The ssh command requires the parameter `-t`, so that it will run screen for "pseudo-tty" (see man ssh).
+> BONUS: On the server running your irc-screen (melkki.cs.helsinki.fi) add a line to cron to launch irc-screen automatically at reboot. The screen command requires the options `-d` and `-m`, so that it will run triggered by the cron daemon (cf. [Screen tutorial](http://www.rackaid.com/blog/linux-screen-tutorial-and-how-to/)).
+> Ps. remove the cron-line if you don’t use IRC.
+
 # [public_html]
 
 Publish your home page on the Internet: http://cs.helsinki.fi/u/username (replace username with your own.)
