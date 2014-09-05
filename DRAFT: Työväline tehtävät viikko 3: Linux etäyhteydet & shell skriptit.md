@@ -11,9 +11,9 @@ Kannettavan tietokoneen saa laitoksella ja muualla yliopiston tiloissa langattom
 
 Seuraa ohjeita ja conffaa eduroam jollekin laitteellesi
 
-- Yleinen: http://www.helsinki.fi/helpdesk/ohjeet/tietoliikenne_ja_etakaytto/langattomat_yhteydet_yliopistolla/index.html
-- Android: http://www.helsinki.fi/helpdesk/ohjeet/mobiililaitteet/android/android_langattomat_yhteydet.html
-- iOS: http://www.helsinki.fi/helpdesk/ohjeet/mobiililaitteet/ios/ios_langattomat_yhteydet.html
+- [Windows, Linux, OSX](http://www.helsinki.fi/helpdesk/ohjeet/tietoliikenne_ja_etakaytto/langattomat_yhteydet_yliopistolla/index.html) 
+- [Android](http://www.helsinki.fi/helpdesk/ohjeet/mobiililaitteet/android/android_langattomat_yhteydet.html)
+- [iOS](http://www.helsinki.fi/helpdesk/ohjeet/mobiililaitteet/ios/ios_langattomat_yhteydet.html)
 
 Ohjeita löytyy myös [fuksiwikistä](http://fuksiwiki.tko-aly.fi/Langattomat_verkot) Eduroamin konffaamiseksi.
 
