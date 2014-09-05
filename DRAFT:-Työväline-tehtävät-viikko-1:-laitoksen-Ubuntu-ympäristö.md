@@ -1,1 +1,0 @@
-https://github.com/HY-TKTL/lapio2014/wiki/Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-1:-laitoksen-Ubuntu-ymp%C3%A4rist%C3%B6
