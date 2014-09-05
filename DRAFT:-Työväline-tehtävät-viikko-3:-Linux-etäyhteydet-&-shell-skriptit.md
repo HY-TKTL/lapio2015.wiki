@@ -9,13 +9,13 @@ Tehtävissä opastetaan jatkuvasti katsomaan man-sivua, esim. `man rsync`. Täll
 
 Kannettavan tietokoneen saa laitoksella ja muualla yliopiston tiloissa langattomaan internet-verkkoon (wlan). Helppo vaihtoehto on vanha HUPnet, mutta suositeltava jo salasanan jatkuvan kyselyn välttämiseksi on uudempi Eduroam.
 
-Seuraa ohjeita ja conffaa eduroam jollekin laitteellesi
+Seuraa ohjeita ja conffaa Eduroam jollekin laitteellesi
 
 - [Windows, Linux, OSX](http://www.helsinki.fi/helpdesk/ohjeet/tietoliikenne_ja_etakaytto/langattomat_yhteydet_yliopistolla/index.html) 
 - [Android](http://www.helsinki.fi/helpdesk/ohjeet/mobiililaitteet/android/android_langattomat_yhteydet.html)
 - [iOS](http://www.helsinki.fi/helpdesk/ohjeet/mobiililaitteet/ios/ios_langattomat_yhteydet.html)
 
-Ohjeita löytyy myös [fuksiwikistä](http://fuksiwiki.tko-aly.fi/Langattomat_verkot) Eduroamin konffaamiseksi.
+Ohjeita löytyy myös [fuksiwikistä](http://fuksiwiki.tko-aly.fi/Langattomat_verkot).
 
 # [ssh-users]
 
