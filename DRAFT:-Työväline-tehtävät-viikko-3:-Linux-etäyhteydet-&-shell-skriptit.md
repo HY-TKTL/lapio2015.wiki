@@ -41,7 +41,7 @@ Kohdehakemiston voi jättää tyhjäksi, mutta kaksoispiste tarvitaan (se merkka
 
 # [scp-2]
 
-Kopioi palvelimelta. Kaksi esimerkkiä:
+Kopioi jokin tiedosto palvelimelta. Kaksi esimerkkiä:
 
 `scp tunnus@shell.cs.helsinki.fi:lähdetiedosto kohdehakemisto`
 
