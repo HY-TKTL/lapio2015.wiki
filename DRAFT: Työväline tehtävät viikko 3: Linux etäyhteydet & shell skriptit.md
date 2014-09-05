@@ -138,7 +138,7 @@ Tavoite on, että ~/Documents on palvelimella hakemisto ~/bakup/Documents, ei ni
 
 # [chmod-redux]
 
-Tarkistetaan & kerrataan että kotihakemistossasi on järkevät oikeudet.
+Tarkistetaan & kerrataan että cs-kotihakemistossasi on järkevät oikeudet.
 
 1. Avaa pääte. Siirry hakemistoon "public_html". Komenna `ls -la`. Kiinnostavia ovat:
     - "." (viittaa nykyiseen hakemistoon eli "public_html")
@@ -164,9 +164,9 @@ Tarkistetaan & kerrataan että kotihakemistossasi on järkevät oikeudet.
     6. Jos public_html -hakemistolla on lukuoikeus vain sinulla, kukaan muu (mukaanlukien www-palvelin) ei näe hakemiston tiedostolistausta. Kuitenkin tiedostot, joilla on lukuoikeuksia, näkyy jos arvaa/tietää tiedostonimen. Esim. aiemmin käytetty http://www.cs.helsinki.fi/u/skaipiai/windows.svg näkyy internetiin & kaikille, vaikka public_html -hakemistoni tiedostolistaus ei näy.
     7. Mahdollinen index.html hakemistossa public_html (tai sen alihakemistoissa) estää kyseisen hakemiston tiedostolistauksen näkymisen julkiseen internetiin, mutta muut opiskelijat näkevät silti tiedostolistauksen laitoksen tiedostojärjestelmän kautta jos hakemistolla on lukuoikeus muilla kuin sinulla.
 
-**Tehtävä.** Laita hakemistoille oikeudet niin, että muut eivät pääse urkkimaan niitä ellet erityisesti halua. Tarkista myös kotihakemistossasi olevien hakemistojen (kuten Documents, Pictures, Downloads …) oikeudet.
+**Tehtävä.** Laita hakemistoille oikeudet niin, että muut eivät pääse urkkimaan niitä ellet erityisesti halua. Tarkista myös cs-kotihakemistossasi olevien hakemistojen (kuten Documents, Pictures, Downloads …) oikeudet.
 
-Erityisesti kotihakemistosi juurella (~) ei kuulu olla luku/kirjoitusoikeutta muilla kuin sinulla.
+Erityisesti cs-kotihakemistosi juurella (~) ei kuulu olla luku/kirjoitusoikeutta muilla kuin sinulla.
 
 ## Shell-skriptit
 
