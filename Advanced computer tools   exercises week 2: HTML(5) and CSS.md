@@ -182,7 +182,7 @@ Then add a CSS selector for that paragraph. You can find help in the section “
 
 # [html-section] 
 
-Okay! Time for some of the biggest improvements in HTML5. Documents are no longer outlined by using h1…h6 elements. Instead the new sectioning elements are used, go read the excellent Mozilla Dev article on the subject.
+Okay! Time for some of the biggest improvements in HTML5. Documents are no longer outlined by using h1…h6 elements. Instead the new sectioning elements are used, go read the excellent [Mozilla Dev article](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document) on the subject.
 
 You should have at least one h1 and one h2 header at the moment. Add some section elements so, that the h1 header is inside one section element and the h2 header is inside two section elements. The page title should be outside of all section elements. Remember indentation! Like this:
 
@@ -210,31 +210,31 @@ You should have at least one h1 and one h2 header at the moment. Add some sectio
 
 Did anything change? Go have a look-see on the browser. Is the HTML code better or worse? Validate!
 
-Use the HTML5 outliner to see if your document structure is correct.
+Use the [HTML5 outliner](http://gsnedders.html5.org/outliner/) to see if your document structure is correct.
 
-Ps. possibly the article element fits your situation better than section.
+> Ps. possibly the [article element](http://html5doctor.com/the-article-element/) fits your situation better than section.
 
 # [html-section-h1]
 
 Now that your document is structured by nesting section elements, we can make a change: make all the header h1 headers. The section elements ensure that the structure is correct, h1…h6 structuring is passé.
 
-Check with the HTML5 outliner.
+Check with the [HTML5 outliner](http://gsnedders.html5.org/outliner/).
 
 Oh but! Now the previous CSS styling for h1 headings broke, because all headings are h1. Fix the CSS so that only first (outermost) h1 heading has a bottom border.
 
 # [html-footer] 
 
-Add a footer element to the end, outside the section elements but inside the body element. The content could be something like “❤ Awesome computer tools website 2013 by Johnny Boy ❤”. You do not need to copy that, you can write whatever you like. Check the semantics of the footer (and other elements).
+Add a footer element to the end, outside the section elements but inside the body element. The content could be something like “❤ Awesome computer tools website 2013 by Johnny Boy ❤”. You do not need to copy that, you can write whatever you like. Check the [semantics of the footer (and other elements)](http://diveintohtml5.info/semantics.html#new-elements).
 
 # [html-time] 
 
-Add a “last modification” time element to the footer. Put both date and time in it.
+Add a “last modification” [time element](http://diveintohtml5.info/semantics.html#time-element) to the footer. Put both date and time in it.
 
-You can automate this later in the exercise [http-ssi].
+> You can automate this later in the exercise [http-ssi].
 
 # [inspector] 
 
-Open Chrome/Chromium's web inspector and/or install Firebug into Firefox. Chrome: wrench icon > Tools > Developer Tools. Or ctrl-shift-i, or f12. Inspector can also be opened by right-clicking any part of page and choosing "Inspect Element".
+Open Chrome/Chromium's web inspector and/or install Firebug into Firefox. Chrome: wrench icon > Tools > Developer Tools. Or <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>i</kbd>, or <kbd>f12</kbd>. Inspector can also be opened by right-clicking any part of page and choosing "Inspect Element".
 
 Choose an h1 element from inspector, and chance its css properties so that turn off the border-bottom. Border line should disappear immediately from the document!
 
@@ -254,13 +254,13 @@ Do a new file: styles.css. Remove the style element from both HTML files, and mo
 
 # [html-stuff] 
 
-Add lots of text to second.html. Header(s), paragraphs, lists, copy-paste something, report today's feelings. Also two images. The other at the beginning of page, other somewhere in the middle. As pseudo html, it should look like this:
+Add lots of text to second.html. Header(s), paragraphs, lists, copy-paste something, report today's feelings. Also **two images**. The other at the beginning of page, other somewhere in the middle. As pseudo html, it should look like this:
 
-h1. Gigantic robots or any other subject which interests you.
+**h1.** Gigantic robots or any other subject which interests you.
 
-img.
+**img.**
 
-p. On this page there's some more gigantic robots with name and image! Tsuippaduips! The text just keeps on going without end, lalalalalala. Don't ues lorem ipsum, it makes the instructors cranky. img. Text continues. You'll need some more text, so that it fills the intire web browser window. It should fill entire window, so that the next exercise succeeds. Good luck!
+**p.** On this page there's some more gigantic robots with name and image! Tsuippaduips! The text just keeps on going without end, lalalalalala. Don't ues lorem ipsum, it makes the instructors cranky. **img.** Text continues. You'll need some more text, so that it fills the intire web browser window. It should fill entire window, so that the next exercise succeeds. Good luck!
 
 # [css-float] 
 
@@ -270,13 +270,13 @@ For the first img: `<img class="left" … />`
 
 And for the second: `<img class="right" … />`.
 
-Add matching CSS selectors to styles.css. Then make the images float!
+Add matching CSS selectors to styles.css. Then make the images [float](http://www.htmldog.com/reference/cssproperties/float/)!
 
 Float the left-classed images the the left, and right-classed images to right. If everything goes correctly, text flows between images and continues automatically under images. If the text is too close of imageds, add marginal.
 
 # [html-a] 
 
-Link first.html→second.html, that is, add an a element to eka.html, which points to second.html. Use relative URLs (just the file name, when files are at the same directory).
+Link first.html→second.html, that is, add an [a element](http://htmldog.com/guides/html/beginner/links/) to first.html, which points to second.html. Use relative URLs (just the file name, when files are at the same directory).
 
 Also add a (second) link to your favorite site, such as your photo gallery, horse site or blog. The link should be interesting, which happens if there's self-created content, or then it's some esoteric hard-to-find treasure site.
 
@@ -308,7 +308,7 @@ Host: www.cs.helsinki.fi
 
 Coolio? Yes! This is the protocol www browser uses to get pages. Now you can make your own www browser, good luck!
 
-Nb. if you need to get pages/stuff from internet via command line and in real life, use curl or wget.
+Nb. if you need to get pages/stuff from internet via command line and in real life, use [curl](http://curl.haxx.se/) or [wget](http://www.gnu.org/software/wget/).
 
 # [html-nav] 
 
@@ -324,41 +324,39 @@ Add a nav element to the beginning of first.html (just after <body> tag). This w
 </nav>
 ```
 
-Also add css styles to nav elements, so that nav has slightly darker background than around it. And some padding, so that the width of darkened background around text looks good. Bonus: remove margin from nav element, so that it begins at the very top-left corner of page.
+Also add css styles to nav elements, so that nav has slightly darker background than around it. And some [padding](http://htmldog.com/guides/css/beginner/margins/), so that the width of darkened background around text looks good. Bonus: remove margin from nav element, so that it begins at the very top-left corner of page.
 
 # [http-ssi] 
 
-Next step would be to add this navigation area to other pages of your site (second.html etc), but! That makes no sense, you don't want to maintain same navigational content on several pages. When you add more pages to your site (third.html maybe), you'd have to update all old pages. Adding pages should be O(1), not O(n).
+Next step would be to add this navigation area to other pages of your site (second.html etc), but! That makes no sense, you don't want to maintain same navigational content on several pages. When you add more pages to your site (third.html maybe), you'd have to update all old pages. Adding pages should be [O(1), not O(n)](http://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/).
 
 We'll do a trick. Move the nav element (with it's content) to a new file named nav.html. In first.html, where the nav element was, add this line:
 
 `<!--#include virtual="nav.html"-->`
 
-Add execution permissions to first.html, and every other page where you will be using this SSI #include directive:
+Add execution permissions to first.html, and every other page where you will be using this [SSI #include](http://en.wikipedia.org/wiki/Server_Side_Includes) directive:
 
 `chmod u+x first.html`
 
-Add the include directive and x permissions to second.html, and any other pages you have.
+Add the include directive and x permissions to *second.html*, and any other pages you have.
 
 HOP. We noted that with most, this works just fine, but with some not. If it doesn't work, continue as follows:
 
-Change {first,second,…}.html file extension to .shtml. Does it work now?
+1. Change {first,second,…}.html file extension to .shtml. Does it work now?
+2. If not, create a file .htaccess containing:
 
-If not, create a file .htaccess containing:
+    `AddHandler server-parsed .shtml`
+3. If it still won't work, check x permissions and report to instructor.
 
-`AddHandler server-parsed .shtml`
-
-If it still won't work, check x permissions and report to instructor.
-
-`<!--  normally this is an HTML comment, which the browser won't render visible -->`, but www server interprets comments starting with # as SSI directives, if the html file has execution permissions (+x). From this follows that SSI directives only work when you open the pages via web server; if you open the html files directly into web browser (via file system), SSI directives will not work.
+> `<!--  normally this is an HTML comment, which the browser won't render visible -->`, but www server interprets comments starting with # as SSI directives, if the html file has execution permissions (+x). From this follows that SSI directives only work when you open the pages via web server; if you open the html files directly into web browser (via file system), SSI directives will not work.
 
 # [css-nav] 
 
 Finally we finalize your navigational links. Basic user interface guidelines dictate, that the current page's navigation link should be hilighted, so the visitor knows where she is.
 
-If the nav element would be copied to every page of your site (instead of just nav.html), you could easily but painfully add the hillight to every page. It's also possible to do highlightation with SSI, but not reasonably, since SSI only has conditional statements (if), no looping statement (for). SSI is not Turing complete.
+If the nav element would be copied to every page of your site (instead of just nav.html), you could easily but painfully add the hillight to every page. It's also possible to do highlightation with SSI, but not reasonably, since SSI only has conditional statements (if), no looping statement (for). SSI is not [Turing complete](http://lemire.me/blog/archives/2011/03/08/breaking-news-htmlcss-is-turing-complete/).
 
-We do a clever CSS trick. Just follow instructions.
+We do a clever [CSS trick](http://lemire.me/blog/archives/2011/03/08/breaking-news-htmlcss-is-turing-complete/). Just follow instructions.
 
 Now adding new pages (third.html, …) is a constant-time operation. It does require three separate edits (into different files), but that we'll just live with.
 
@@ -366,7 +364,7 @@ Now adding new pages (third.html, …) is a constant-time operation. It does req
 
 UI guidelines also tell us, that the current navigation link should not be a link. This is not as serious as highlighting it, so we'll do it as a fun JavaScript exercise.
 
-Copy-paste following working JavaScript code to your site. Here's some view on where to put JavaScript. We also suggest putting it into separate .js file.
+Copy-paste following working JavaScript code to your site. Here's [some view](http://stackoverflow.com/questions/196702/where-to-place-javascript-in-a-html-file) on where to put JavaScript. We also suggest putting it into separate .js file.
 
 ```javascript
 document.addEventListener("DOMContentLoaded", function() {
@@ -389,11 +387,11 @@ Bonus. If you got excited, you can also redo task [css-nav] with JavaScript. It'
 
 # [html-video]
 
-Add a sexy HTML5 video element to your site. There's a complete example in the link. Add controls to the element, so you can play/pause/fullscreen. Also check the "browser support" table about working video formats in different browsers.
+Add a sexy [HTML5 video element](http://en.wikipedia.org/wiki/HTML5_video) to your site. There's a complete example in the link. Add controls to the element, so you can play/pause/fullscreen. Also check the "browser support" table about working video formats in different browsers.
 
-You can produce the video file yourself, or pick from internet. For example you can grab videos from YouTube in semistandard webm format by installing (for example) YouTube Video Download add-on. Downloading videos might not be according to YouTube's license.
+You can produce the video file yourself, or pick from internet. For example you can grab videos from YouTube in semistandard [webm format](http://en.wikipedia.org/wiki/WebM). Downloading videos might not be according to YouTube's license.
 
-BOOM. Here's some extra thought about making your own video.
+**BOOM. Here's some extra thought about making your own video.**
 
 Okay! If you're excited (AND WHO'S NOT???), here's suggested programs for creating videos. On Ubuntu, all of these create videos in ogv format, which work in Chrome and Firefox.
 
@@ -411,27 +409,27 @@ Okay! If you're excited (AND WHO'S NOT???), here's suggested programs for creati
 
 3. Screencast, ie. save the computer screen events
 
-    - Ubuntu: recordmydesktop (installed on department)
-    - OS X: QuickTime Player
-    - Windows: maybe the free (beer) & free (speech) CamStudio?
+    - Ubuntu: [recordmydesktop](http://www.howtogeek.com/howto/24742/record-screen-activity-in-ubuntu-with-recordmydesktop/) (installed on department)
+    - OS X: [QuickTime Player](http://www.makeuseof.com/tag/quick-screencasting-using-quicktime-x-in-mac-snow-leopard/)
+    - Windows: maybe the free (beer) & free (speech) [CamStudio](http://camstudio.org/)?
 
-Offer your videos in at least mp4 and ogv/webm formats, so that they work in nearly every browser. FFmpeg and MEncoder do format conversions:
+Offer your videos in at least mp4 and ogv/webm formats, so that they work in [nearly every browser](http://en.wikipedia.org/wiki/HTML5_video#Browser_support). [FFmpeg](http://ffmpeg.org/ffmpeg.html) and [MEncoder](http://www.mplayerhq.hu/DOCS/HTML/en/mencoder.html) do format conversions:
 
-1. mp4→ogv: ffmpeg -i in.mp4 -sameq -acodec libvorbis out.ogv
-2. ogv→mp4: mencoder in.ogv -of lavf -lavfopts format=mp4 -ovc x264 -oac faac -o out.mp4
+1. mp4→ogv: `ffmpeg -i in.mp4 -sameq -acodec libvorbis out.ogv`
+2. ogv→mp4: `mencoder in.ogv -of lavf -lavfopts format=mp4 -ovc x264 -oac faac -o out.mp4`
 
-FFmpeg and MEncoder also do all other possible video processing. Useful might be changing (usually lowering) the resolution/bitrate. See for example beginners ffmpeg tutorial.
+FFmpeg and MEncoder also do all other possible video processing. Useful might be changing (usually lowering) the resolution/bitrate. See for example [beginners ffmpeg tutorial](http://linuxers.org/tutorial/ffmpeg-tutorial-beginners).
 
 ### Graphical format conversion?
 
-- Windows? Miro VideoConverter.
-- OS X? MPEG Streamclip, ffmpegX or Miro.
-- Ubuntu? Transmageddon.
+- Windows? [Miro VideoConverter](http://www.mirovideoconverter.com/).
+- OS X? [MPEG Streamclip](http://www.squared5.com/), [ffmpegX](http://www.ffmpegx.com/) or Miro.
+- Ubuntu? [Transmageddon](http://www.linuxrising.org/).
 
-For ripping DVDs, gorgeous HandBrake!
+For ripping DVDs, gorgeous [HandBrake](https://handbrake.fr/)!
 
 HELLO. Excersises have ended. Before you yell paja pony to come and validate:
 
-1. Check indentation. Computer scientists indent everything, always.
-2. Validate your page. Ponies will not accept invalid code.
-3. Also document outline is worth checking out. THANKYOU!
+1. [Check indentation](http://en.wikipedia.org/wiki/Indent_style). Computer scientists indent everything, always.
+2. [Validate your page](http://html5.validator.nu/). Ponies will not accept invalid code.
+3. Also [document outline](http://gsnedders.html5.org/outliner/) is worth checking out. THANKYOU!
