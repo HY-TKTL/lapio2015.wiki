@@ -110,13 +110,13 @@ Fix umlauts. Hopefully in educational and enlightening way.
     
     - gedit shows the encoding, when you hover the pointer on the tab
 
-        in the terminal: file shows the encoding and the file type:
+        in the terminal: [file](http://en.wikipedia.org/wiki/File_%28command%29) shows the encoding and the file type:
 
         ```
         user@melkki:~/public_html$ file -i *
         eka.html:  text/html; charset=utf-8
         ```
-    - a lovely little tool, curl, shows the file encoding as the www server sends it (header Content-Type):
+    - a lovely little tool, [curl](http://curl.haxx.se/), shows the file encoding as the www server sends it (header Content-Type):
 
         `curl -I http://www.cs.helsinki.fi/u/username/first.html`
 
@@ -124,15 +124,15 @@ Fix umlauts. Hopefully in educational and enlightening way.
 
 3. Do the umlauts show up correctly in the browser?
 
-    We use, and you should too, the UTF-8 character encoding. At least gedit saves files as UTF-8 by default. On the other hand HTTP protocol defines ISO-8859-1 as the default encoding, so we have to explicitly say that we are using UTF-8.
+    We use, and you should too, the UTF-8 character encoding. At least gedit saves files as UTF-8 by default. On the other hand [HTTP protocol](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) defines ISO-8859-1 as the default encoding, so we have to explicitly say that we are using UTF-8.
 
 4. Fix umlauts.
 
     You can do this in two ways:
 
-    - .htaccess, which is created in ~/public_html, so it has an effect on all the HTML documents you have
-    - meta charset, which must be set in each HTML document you create
-    - (actually, there are other options)
+    - [.htaccess](http://www.charset.org/), which is created in public_html, so it has an effect on all the HTML documents you have
+    - [meta charset](http://diveintohtml5.info/semantics.html#encoding), which must be set in each HTML document you create
+    - (actually, there are [other options](http://en.wikipedia.org/wiki/Character_encodings_in_HTML))
 
 # [html-list] 
 
