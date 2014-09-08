@@ -59,7 +59,7 @@ cd public_html
 mv index.html old_index.html
     
 # make public_html directory listing visible for the world:
-chmod a+r ~/public_html
+chmod a+r public_html
 
 # (is probably by default already)
 ```
