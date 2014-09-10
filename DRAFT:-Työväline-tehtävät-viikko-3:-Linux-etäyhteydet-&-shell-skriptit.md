@@ -71,7 +71,7 @@ Graafista scp:tä vieläkin kätevämpi on ssh-verkkolevy: laitoksen kotihakemis
 
 - Ubuntu 14.04
     - avaa tiedostoselain (Home folder); File > Connect to server. 
-    - Server address: sftp://omatunnus@shell.cs.helsinki.fi
+        - Server address: sftp://omatunnus@shell.cs.helsinki.fi
 
 - Ubuntu 12.04
     - avaa tiedostoselain (Home Folder); File > Connect to Server.
