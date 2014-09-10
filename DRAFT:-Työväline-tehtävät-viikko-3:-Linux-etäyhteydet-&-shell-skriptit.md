@@ -176,6 +176,8 @@ Erityisesti cs-kotihakemistosi juurella (~) ei kuulu olla luku/kirjoitusoikeutta
 
 No nyt! Kaikki aiemmat tehtävät ovat johtaneet sinut tähän hetkeen. Tehtävät eivät ole vaikeita, ja pajassa autetaan. Jos tehtävät silti ovat vaikeita, muista että kaikkia tehtäviä ei tarvitse tehdä päästäkseen kurssia läpi.
 
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
+
 ### Materiaalia
 
 `man komento` (joskus `help komento`), lisämatskua `info komento`.
