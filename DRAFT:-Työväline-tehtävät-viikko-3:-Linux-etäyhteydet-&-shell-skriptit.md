@@ -69,8 +69,10 @@ Asenna jokin näistä (riippuen käyttöjärjestelmästäsi) ja ota yhteys laito
 
 Graafista scp:tä vieläkin kätevämpi on ssh-verkkolevy: laitoksen kotihakemistosi näkyy koneella kuin se olisi ulkoinen (hidas) kovalevy!
 
-Ubuntu: avaa tiedostoselain (Home Folder); File > Connect to Server. Täytä avautuva ikkuna seuraavin tiedoin.
+Ubuntu 14.04: avaa tiedostoselain (Home folder); File > Connect to server. 
+- Server address: sftp://omatunnus@shell.cs.helsinki.fi
 
+Ubuntu 12.04: avaa tiedostoselain (Home Folder); File > Connect to Server. Täytä avautuva ikkuna seuraavin tiedoin.
 - Server: "shell.cs.helsinki.fi"
 - Type: "SSH"
 - Folder: "/cs/fs/home/tunnus" (korvaa tunnus omallasi)
