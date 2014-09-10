@@ -1,3 +1,5 @@
+**Mikäli mahdollista kannattaa tehdä tehtävät kotonta käsin tai vähintäänkin omalla tietokoneella.** Pajakoneiden käyttämä levypalvelin näyttäisi olevan jatkuvasti enemmän ja enemmän jumissa.
+
 Jos teet tehtäviä kotikoneella TAI IHAN MUUTENKIN, kannattaa taas pitää tehtäväpäiväkirjaa, johon kirjaat lopulliset komennot & kommentit. Tehtävät voi mahdollisesti tarkastaa päiväkirjasta, niin ei tarvii 
 
 - raahata kotikonetta kouluun
