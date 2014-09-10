@@ -189,6 +189,8 @@ No nyt! Kaikki aiemmat tehtävät ovat johtaneet sinut tähän hetkeen. Tehtäv�
 
 ### Ohjeita
 
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
+
 Script==skripti==shell-skripti==komentojono==komento==ohjelma==suoritettava tiedosto.
 
 Kaikki tehtävät tehdään päätteessä (komentorivillä), mutta voit toki muokata tuotettavia tiedostoja haluamassasi tekstieditorissa. Ne ovat kaikki ihan tavallisia tekstitiedostoja. Tehtävät voit tehdä ainakin a) laitoksen koneilla, b) oman kotikoneen ubuntulla, ja/tai c) ssh:n yli laitoksen palvelimilla.
@@ -235,6 +237,8 @@ Voit kokeilla esimerkkiä tallentamalla yllä olevat sisennetyt 14 riviä (#-kom
 
 # [bash-kaiku]
 
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
+
 Tee shell-skripti kaiku, joka tulostaa ruudulle kaikki sille annetut parametrit. Näin:
 
 ```
@@ -247,6 +251,8 @@ Tallenna kotihakemistoosi nimellä kaiku, anna tiedostolle suoritusoikeus ja kok
 HUOM: parametrien määrä voi olla mikä vaan, pitää toimia monella tai vähällä.
 
 # [bash-scripts]
+
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
 
 Luo kotihakemistoosi hakemisto scripts ja siirrä kaiku-skripti (tiedosto) sinne.
 
@@ -264,6 +270,8 @@ menee vaan yhä paremmin!
 
 # [bash-wget-images]
 
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
+
 Tee shell-skripti wget-images, joka komennolla [wget](http://en.wikipedia.org/wiki/Wget) hakee antamastasi www-osoitteesta kaikki kuvat (eli ainakin jpg- ja png-tiedostot) nykyiseen hakemistoon.
 
 Tallenna edellisessä tehtävässä luomaasi scripts-hakemistoon nimellä wget-images ja anna suoritusoikeus.
@@ -280,6 +288,8 @@ Ps. siinä vaiheessa kun skriptisi alkaa hakea loputtomasti tiedostoja mun inter
 
 # [bash-manpdf]
 
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
+
 Tee skripti manpdf, joka tekee annetusta mistä tahansa man-sivusta pdf-tiedoston. Esim. "man bash" → bash.pdf:
 
 `man -t bash | ps2pdf - bash.pdf`
@@ -287,6 +297,8 @@ Tee skripti manpdf, joka tekee annetusta mistä tahansa man-sivusta pdf-tiedosto
 Tallenna scripts-hakemistoon, anna suoritusoikeus ja testaa esimerkiksi komennolla `manpdf cat`.
 
 # [cron]
+
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
 
 Tässä tehtävässä tehdään oma cron. Cron-tauluun voidaan laittaa ohjelmia ajautumaan säännöllisesti! Lue ensin tehtävänanto ja huomautukset ennen kuin lähdet tekemään.
 
@@ -300,9 +312,13 @@ Suosittelemme tekemään näin: luo oma crontab-tiedosto, esim. "~/kron.tab". Li
 
 # [cron-delete]
 
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
+
 Ohjaajan läsnäollessa poista käytöstä höpsö kerran minuutissa tiedostoon kirjoittava cronisi. Jos haluat tehdä omaan käyttöön croneja, voit tehdä ne myöhemmin.
 
 # [bash-thumb]
+
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
 
 Tee kuvankäsittelyskripti thumb, joka tekee parametriksi annetuista kuvatiedostoista eri-kuvakokoiset versiot [ImageMagickin](http://www.imagemagick.org/) [convert](http://www.imagemagick.org/script/convert.php)-komennolla.
 
