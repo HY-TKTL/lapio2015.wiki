@@ -270,6 +270,8 @@ tunnus@melkinkari:~$ kaiku menee vaan yhä paremmin\!
 menee vaan yhä paremmin!
 ```
 
+> Huom. laitoksen palvelimilla *.profile* tiedostossasi tulee olla rivi `. ~/.bashrc`
+
 # [bash-wget-images]
 
 **Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
