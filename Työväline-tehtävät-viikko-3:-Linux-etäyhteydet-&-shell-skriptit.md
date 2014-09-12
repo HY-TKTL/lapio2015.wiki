@@ -270,7 +270,7 @@ tunnus@melkinkari:~$ kaiku menee vaan yhä paremmin\!
 menee vaan yhä paremmin!
 ```
 
-> Huom. laitoksen palvelimilla *.profile* tiedostossasi tulee olla rivi `. ~/.bashrc`
+> Huom. laitoksen palvelimilla *.profile* tiedostossasi tulee olla rivi `. "$HOME/.bashrc"`
 
 # [bash-wget-images]
 
