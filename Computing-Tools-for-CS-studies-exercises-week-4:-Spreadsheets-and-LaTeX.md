@@ -143,7 +143,7 @@ Change the functions on the TOTAL-row in the columns Autumn-Spring-Summer so tha
 
 **HC MEGABONUS.** It might be possible to make also this per-semester credits don't count for redone courses. Let us know if you do! [One exercise point awarded!]
 
-LaTeX
+## LaTeX
 
 For those thoroughly fed up with Microsoft Word and other conventional word processors, there is also another option: LaTeX. If HTML is the way coders create web pages, LaTeX is the way computer scientists (and all other respectful natural scientists as well) create documents.
 
