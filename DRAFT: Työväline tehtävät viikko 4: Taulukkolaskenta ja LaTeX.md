@@ -109,7 +109,7 @@ Nyt (vasta nyt) voit lisätä lisää lukuja listaan. Tarkista aina lisäyksen j
 
 Tehdään pieni opintosuunnitelma/historia. Näyttää lopuksi n. tältä. Kuvassa on suoritettu syksyllä 2014 kurssit Työväline ja TVT-ajokortti, sekä keväällä 2015 kurssi JTKT.
 
-| kurssi         |        | op      | x  | syksy 2014 | kevät 2015 | kesä 2015 | ... |
+| kurssi         |        | op      | x  | syksy 2014 | kevät 2015 | kesä 2015 |     |
 | -------------- | -----: | ------: | -: | ---------- | ---------- | --------- | --- |
 | Työväline      |        | 1       | 1  | x          |            |           |     |
 | TVT-ajokortti  |        | 3       | 1  | x          |            |           |     |
