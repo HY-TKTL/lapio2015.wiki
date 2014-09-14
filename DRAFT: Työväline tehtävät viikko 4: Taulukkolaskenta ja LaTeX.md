@@ -1,5 +1,3 @@
-Työväline-tehtävät viikko 4: taulukkolaskenta ja LaTeX
-
 Finaali! Tehtävät helppoja & kivoja & niitä on vähän. ♥
 
 ## Taulukkolaskenta
@@ -53,7 +51,7 @@ Matti ja Sampe ovat seikkailleet Berliinissä. Tutustu oheiseen muistivihkosta k
 | | |
 | Sampe maksaa: | **4,30 €** |
 
-Listassa Matin maksamat huvit ovat plussaa, Sampen maksamat miinusta. Kun oletetaan, että kumpikin on osallistunut hupeihin tasan `(puolet+puolet)`, saadaan tasaussumma kaavalla `sum(ostokset)/2`.
+Listassa Matin maksamat huvit ovat plussaa, Sampen maksamat miinusta. Kun oletetaan, että kumpikin on osallistunut hupeihin tasan (puolet+puolet), saadaan tasaussumma kaavalla `sum(ostokset)/2`.
 
 Laajenna lista kolmen tai useamman kaverin tasauslistaksi! Nyt positiivinen/negatiivinen -avaruuden binääriulottuvuus ei riitä, vaan tarvitaan lisää logiikkaa.
 
@@ -125,7 +123,7 @@ Kavenna liian leveitä sarakkeita (vetämällä hiirellä), ainakin op- ja x-sar
 
 # [taulukko-opsu 2/4] 
 
-Laita x-sarakkeeseen (op- ja syksy 2013 -sarakkeiden välissä) kaava, joka laskee kurssin suoritusten lukumäärän, eli kyseisen kurssin riviä oikealle päin mentäessä tulevat x-kirjaimet. Funktio [counta](https://wiki.openoffice.org/wiki/Documentation/How_Tos/Conditional_Counting_and_Summation) on ratkaisu (voit laskea myös muut kirjaimet/numerot kuin x:t, kunhan tyhjiä ei lasketa). Käytännössä siis x-sarakkeen arvo on aina 0 tai 1. Paitsi jos kurssi uusitaan, tästä myöhemmin.
+Laita x-sarakkeeseen (op- ja syksy 2014 -sarakkeiden välissä) kaava, joka laskee kurssin suoritusten lukumäärän, eli kyseisen kurssin riviä oikealle päin mentäessä tulevat x-kirjaimet. Funktio [counta](https://wiki.openoffice.org/wiki/Documentation/How_Tos/Conditional_Counting_and_Summation) on ratkaisu (voit laskea myös muut kirjaimet/numerot kuin x:t, kunhan tyhjiä ei lasketa). Käytännössä siis x-sarakkeen arvo on aina 0 tai 1. Paitsi jos kurssi uusitaan, tästä myöhemmin.
 
 Vaihda koko x-sarakkeen tekstin väriksi harmaa, koska se on luonteeltaan apusarake.
 
