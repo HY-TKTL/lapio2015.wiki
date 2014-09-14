@@ -95,7 +95,7 @@ For each person, add a formula “to pay”, which gives the difference between 
 | Inflatable octo |       |       |       |       |       |
 | **TOT**         | **2** | **2** | **0** | **0** | **4** |
 | /4              |       |       |       |       | 1     |
-| maksettavaa     | -1    | -1    | 1     | 1     |       |
+| to pay          | -1    | -1    | 1     | 1     |       |
 
 Now (and only now) you can start adding more numbers into your table. Always check, after you’ve added a figure, that your formulas work correctly. Make especially sure that the sum of the figures on the row “to pay” is zero (0)!
 
