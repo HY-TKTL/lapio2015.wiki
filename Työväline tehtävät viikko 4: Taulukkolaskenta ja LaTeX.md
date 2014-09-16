@@ -1,5 +1,7 @@
 Finaali! Tehtävät helppoja & kivoja & niitä on vähän. ♥
 
+**Kurssilla on tullut paljon asioita joita materiaalissa ei sanota suoraan. Iso osa käpistelyä on tiedonhaku netistä ja muista lähteistä, sitä on syytä siis opetella jo ensimmäisestä kurssista alkaen. Vinkkejä Googlen käyttöön: http://news.distractify.com/geek/google-tips/** 
+
 ## Taulukkolaskenta
 
 Taulukkolaskentatehtävät voit tehdä haluamallasi taulukkolaskentaohjelmalla. Suositus on [Google Docs](http://docs.google.com). Muita: LibreOffice, Microsoft Office, Apple Numbers.
