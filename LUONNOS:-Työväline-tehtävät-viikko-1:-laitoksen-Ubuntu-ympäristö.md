@@ -4,6 +4,15 @@ Pajaohjaaja merkitsee tehtävät tehdyksi pajassa. Tehtäviä tehdessä on suota
 
 Apua tehtäviin löytyy internetistä. Erityisesti [TKO-älyn fuksiwiki](http://fuksiwiki.tko-aly.fi/Fuksiwiki) ja laitoksen [tietotekniikka-sivut](https://www.cs.helsinki.fi/tietotekniikka/) ovat hyödyllisiä.
 
+Tarkoitus ei ole, että ohjeissa kerrotaan kaikki. Opiskelemme **Tietojenkäsittelytiedettä**, ja siksi 
+hakukone on todella tärkeä, ei pelkästään tällä vaan kaikilla laitoksen kursseilla. Ei pidä kuitenkaan
+panikoida jos ei löydä haluamaansa asiaa internetistä, pajasta saa apua. Osa tehtävistä on kuitenkin 
+sen verran yksinkertaisia, että ohjaajan voi olla tosi vaikea antaa niihin vinkkiä ilman että paljastaa
+ratkaisun!
+
+**Jos on jotain ohjaajiin liittyvää palautetta tai kommenttia, niin se on erittäin tervetullutta Chang Rajanille tai Joni Salmelle, chra (ät) cs.helsinki.fi tai josalmi (ät) cs.helsinki.fi**
+
+
 Tehtävät on numeroinnin sijaan nimetty [näin], jolloin niihin voi yksikäsitteisesti viitata ja etsiä selaimen hakutoiminnolla (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
 # [ubuntu]
@@ -285,6 +294,8 @@ drwx--x--x 52 tunnus tkol    4096 elo   25 21:59 ..
 
 > Kun luot tiedostoja laitoksen koneilla tai ylipäätään Ubuntulla, oikeudet ovat oletuksena `-rw-r--r--`: sinulla on luku- ja kirjoitusoikeus, lisäksi ryhmällä (group) ja muilla (others) on lukuoikeus. Oletusoikeudet voi halutessaan vaihtaa komennolla [umask](http://en.wikipedia.org/wiki/Umask).
 
+POISTETAAN TÄMÄ:
+
 # [plan]
 
 Luo [cs-kotihakemistoosi](#kotihakemistot) `.plan`-tiedosto (huom. piste) haluamallasi tekstieditorilla tai vaikka komennolla echo, jonka tulostuksen ohjaat tiedostoon [uudelleenohjaus-operaattorilla >](http://en.wikipedia.org/wiki/Redirection_(computing)). Laita tiedostoon MAAILMANVALLOITUSSUUNNITELMASI.
@@ -293,6 +304,12 @@ Komenna ssh-palvelimella `cat .plan`, tulostaa (näytölle) tiedoston sisällön
 
 Voit myös urkkia vieressä istuvien maailmanvalloitussuunnitelmia fingerillä. Kysy käyttäjätunnusta ja koklaa. Tämä toimii vasta kun edellisessä [public_html](#public_html) -tehtävässä on lisätty kotihakemistoon `a+x` -oikeudet.
 
+# [git]
+
+Git on erittäin hyödyllinen työkalu jota käytetään todella monella laitoksen kurssilla, sekä työelämässä. Lisäksi on olemassa palvelu nimeltä Github, jota myös käytetään hyvin laajasti. Pikakatsaus siihen mitä git ja Github ovat löytyy [täältä](http://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/). Teemme pikakurkistuksen gitin toimintaan kloonaamalla repositorion. Ylläoleva linkki selventää myös tätä. Kloonaaminen tarkoittaa, että kopioimme jonkin projektin koko sisällön (koodin) omalle koneellemme. 
+
+Git löytyy laitoksen koneilta ja kaikista Ubuntu-asennuksista valmiiksi. Kloonaa (muista `man git` tai `git --help`!) haluamasi repositorio koneellesi ja käy vilkaisemassa sen sisältöä. Esimerkkejä Java-repositorioista on [JUnit](https://github.com/junit-team/junit) ja [Google Guava](https://github.com/google/guava)
+ 
 # [montako-tehtävää]
 
 Laske automatisoidusti (eli komentoriviltä), montako tehtävää tässä html-dokumentissa on.
