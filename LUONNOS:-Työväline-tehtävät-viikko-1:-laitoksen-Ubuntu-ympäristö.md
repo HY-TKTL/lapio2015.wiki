@@ -4,9 +4,9 @@ Pajaohjaaja merkitsee tehtävät tehdyksi pajassa. Tehtäviä tehdessä on suota
 
 Apua tehtäviin löytyy internetistä. Erityisesti [TKO-älyn fuksiwiki](http://fuksiwiki.tko-aly.fi/Fuksiwiki) ja laitoksen [tietotekniikka-sivut](https://www.cs.helsinki.fi/tietotekniikka/) ovat hyödyllisiä.
 
-Tarkoitus ei ole, että ohjeissa kerrotaan kaikki. Opiskelemme **Tietojenkäsittelytiedettä**, ja siksi 
+Tarkoitus ei ole, että ohjeissa kerrotaan kaikki. Opiskelemme **Tietojenkäsittelytiedettä**, ja siksi
 hakukone on todella tärkeä, ei pelkästään tällä vaan kaikilla laitoksen kursseilla. Ei pidä kuitenkaan
-panikoida jos ei löydä haluamaansa asiaa internetistä, pajasta saa apua. Osa tehtävistä on kuitenkin 
+panikoida jos ei löydä haluamaansa asiaa internetistä, pajasta saa apua. Osa tehtävistä on kuitenkin
 sen verran yksinkertaisia, että ohjaajan voi olla tosi vaikea antaa niihin vinkkiä ilman että paljastaa
 ratkaisun!
 
@@ -18,10 +18,6 @@ Tehtävät on numeroinnin sijaan nimetty [näin], jolloin niihin voi yksikäsitt
 # [ubuntu]
 
 Boottaa kone Ubuntuun, jos se on Windowsissa. Tai laita kone päälle jos ei ole.
-
-# [emo]
-
-http://emo-2014.herokuapp.com/
 
 # [ktunnus]
 
@@ -42,16 +38,6 @@ Myöhemmin tehtävässä [email-ohjaus](#email-ohjaus) ohjataan helsinki.fi -pos
 > HUOM: Mappi-postin kanssa saattaa joutua hiukan tapella, mutta fuksiwikin ohjeista löytyy mappi-postipalvelimen osoite (ml.mappi.helsinki.fi), ja kertomalla se Thunderbirdille pitäisi toimia. Myös postin lähetys onnistuu, mutta lähetetyn viestin kopiointi Sent-kansioon ei välttämättä.
 
 > *HUOM: Laitoksella on käytössä [DMARC](http://www.cs.helsinki.fi/uutiset/77619), eli kaiken sähköpostin joka väittää tulevansa cs.helsinki.fi -osoitteesta pitää oikeasti tulla sieltä. Jos et ymmärtänyt, kysy ohjaajalta.*
-
-# [rss]
-
-Lisää [Työväline-blogin](http://blogs.helsinki.fi/tyovaline-2014/) RSS-syöte 
-
-1. Firefoxiin tai haluamaasi selaimeen 
-2. Thunderbirdiin 
-3. Sekä halutessasi [Feedlyyn](http://feedly.com/). Tarjolla myös näppärät mobiilisovellukset syötteiden lukemiseen.
-
-Lisää saman tien muita hyödyllisiä RSS-syötteitä käyttämääsi RSS-lukijaan (Thunderbird tai Feedly): [Sarjakuvia](http://xkcd.com/), [uutisia](http://www.hs.fi/rss/), blogeja, mitä muuta? (Kaikista edellisistä linkeistä löytyy RSS-syöte, käytä selaimen etsi-toimintoa!)
 
 # [terminal]
 
@@ -81,7 +67,7 @@ Kaikista komennoista saa ohjeen komennolla `man komento` tai `help komento`. Man
 
 Man on manuaalisivujen selain. Se näyttää erikoisia [groff-formatoituja](http://en.wikipedia.org/wiki/Man_page) tekstitiedostoja. Itse selaukseen man käyttää [less](http://en.wikipedia.org/wiki/Less_(Unix))-komentoa, ja näillä onkin samat näppäinkomennot. Tärkeimmät:
 
-| Komento | Selite |
+| Komento | Selite |
 | ------- | ------ |
 | <kbd>↓</kbd> / <kbd>↑</kbd> | Selaa alas/ylöspäin |
 | <kbd>pagedown</kbd> / <kbd>pageup</kbd> | selaa alas/ylöspäin sivu kerrallaan |
@@ -103,11 +89,11 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 
 > HUOM! Etäpalvelimilla on eri kotihakemisto kuin mikroluokkien tietokoneilla.
 
-*[AD-kotihakemistoon](#kotihakemistot) pääsee tktl-pangolin.it.helsinki.fi palvelimelta* 
+*[AD-kotihakemistoon](#kotihakemistot) pääsee tktl-pangolin.it.helsinki.fi palvelimelta*
 
 # [kotihakemistot]
 
-Käytössäsi on kaksi eri kotihakemistoa. 
+Käytössäsi on kaksi eri kotihakemistoa.
 
 - Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla)
 - CSFS (CS) kotihakemisto (Laitoksen Linux-palvelimet) polussa `/home/tktl-csfs/fs2/home/*kayttajatunnus*`
@@ -116,7 +102,7 @@ Käytössäsi on kaksi eri kotihakemistoa.
 
 Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s ......... ...`
 
-Tutustu ln-komennon ohjeeseen komentamalla `man ln` ja selvitä kuinka symbolinen linkki luodaan. 
+Tutustu ln-komennon ohjeeseen komentamalla `man ln` ja selvitä kuinka symbolinen linkki luodaan.
 
 # [rdesktop]
 
@@ -136,9 +122,9 @@ Kirjaudu sisään laitoksen tunnuksilla. Kirjautuminen saattaa kestää useita m
 
 # [ubuntu-launcher]
 
-Lisää pääte/Terminal Unity-käynnistimeksi (vasemman reunan pikakuvakkeeksi). [Ohjeet](https://help.ubuntu.com/12.04/ubuntu-help/shell-apps-favorites.html). 
+Lisää pääte/Terminal Unity-käynnistimeksi (vasemman reunan pikakuvakkeeksi). [Ohjeet](https://help.ubuntu.com/12.04/ubuntu-help/shell-apps-favorites.html).
 
-Lisää satunnaisiin windows-tarpeisiin kätevä etäwindows käynnistimeksi. 
+Lisää satunnaisiin windows-tarpeisiin kätevä etäwindows käynnistimeksi.
 
 Uusissa Ubuntuissa omien käynnistimien tekeminen on [ihanan (tai siis järjettömän) vaikeaa](https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles). Laitoksella toimii  suoraan lopussa kerrottu gnome-desktop-item-edit -komento. Huom. luomasi käynnistin menee työpöydälle, josta se pitää vielä lisätä Unity-käynnistimeksi.
 
@@ -158,7 +144,7 @@ Raportoi editoriin päivän fiiliksesi ja tallenna tekstitiedosto tehtävässä 
 
 Bonus: Mikä on ohpe-kurssin toivoma Java-koodin sarkainleveys (tab width)?
 
-> Muita tekstieditoreja: ihanaksi todettu [Sublime Text](http://www.sublimetext.com/3).
+> Muita tekstieditoreja: [Atom](https://atom.io/) ja [Sublime Text](http://www.sublimetext.com/3). Molemmat tukevat Macejä, Linuxia ja Windowsia.
 
 # [nano]
 
@@ -180,7 +166,7 @@ Komenna `nano Moi.java`. Copy-paste, tallenna ja poistu nanosta: <kbd>ctrl</kbd>
 
 Käännä ja suorita luomasi java-tiedosto: `javac Moi.java`, `java Moi`.
 
-> Nanon komentoja: <kbd>ctrl</kbd> + <kbd>x</kbd> lopettaa (ja kysyy tallennetaanko, jos teit muutoksia tiedostoon). <kbd>ctrl</kbd> + <kbd>o</kbd> tallentaa, muttei poistu nanosta. Lisää komentoja nanon alareunassa. 
+> Nanon komentoja: <kbd>ctrl</kbd> + <kbd>x</kbd> lopettaa (ja kysyy tallennetaanko, jos teit muutoksia tiedostoon). <kbd>ctrl</kbd> + <kbd>o</kbd> tallentaa, muttei poistu nanosta. Lisää komentoja nanon alareunassa.
 
 *Ps. Putty-ssh:lla ja nanolla voit ohjelmoida Javaa kotiwindowsista: avaa kaksi Putty-ssh:ta. Toisessa `nano moi.java`, <kbd>ctrl</kbd> + <kbd>o</kbd> tallentaa. Toisessa `javac moi.java && java moi`. Tosin ohpe-kurssilla tämä tehdään paremmin, käyttämällä [NetBeansia](https://netbeans.org/).*
 
@@ -218,7 +204,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 **OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää CSFS-kotihakemistoon lisätä .bash_aliases ja lisäksi vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bash_aliases"`
 
 > Lisää tietoa yllä OBS-sivutusta aiheesta (login- ja non-login-shell).
-> 
+>
 > http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html
 > http://stefaanlippens.net/bashrc_and_others
 
@@ -258,8 +244,14 @@ Alla lyhyet ohjeet, [fuksiwikissä](http://fuksiwiki.tko-aly.fi/S%C3%A4hk%C3%B6p
 
 Testaa lähettämällä postia osoitteeseen, jonka ohjasit toiseen osoitteeseen.
 
-# [ssh-irc]
+# [http]
+  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2015-ohjelmointi.mooc.fi/viikko1/) koneellemme.
+  Avaa ensin tiedosto haluamallasi tekstieditorilla (nano, gedit). Mitä huomaat? Avaa nyt sivu selaimessa komennolla `firefox <tiedoston nimi>`  (Tiedosto on luultavasti nimeltään index.html). Nyt näyttää paremmalta, mutta jotain on vieläkin hassusti.
 
+  Tämä johtuu siitä, että latasimme ainoastaan sivun HTML-koodin. Kuitenkin olellinen osa nettisivuja on myös Javascript ja CSS, joita emme saaneet ladattua mukaan. Perehdymme näihin syvällisemmin ensi viikolla.
+
+
+# [ssh-irc]
 
 1. Noudata [fuksiwikin ohjeita](http://fuksiwiki.tko-aly.fi/IRC-ohjeet) irkin päälle laittamiseksi ja käy ainakin kääntymässä kanavalla #lapio2014 IRCnetissä. Kanavalla ei tarvitse sanoa mitään.
 
@@ -294,7 +286,11 @@ drwx--x--x 52 tunnus tkol    4096 elo   25 21:59 ..
 
 > Kun luot tiedostoja laitoksen koneilla tai ylipäätään Ubuntulla, oikeudet ovat oletuksena `-rw-r--r--`: sinulla on luku- ja kirjoitusoikeus, lisäksi ryhmällä (group) ja muilla (others) on lukuoikeus. Oletusoikeudet voi halutessaan vaihtaa komennolla [umask](http://en.wikipedia.org/wiki/Umask).
 
-POISTETAAN TÄMÄ:
+# [git]
+
+Git on erittäin hyödyllinen työkalu jota käytetään todella monella laitoksen kurssilla, sekä työelämässä. Lisäksi on olemassa palvelu nimeltä Github, jota myös käytetään hyvin laajasti. Pikakatsaus siihen mitä git ja Github ovat löytyy [täältä](http://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/). Teemme kurkistuksen gitin toimintaan kloonaamalla repositorion. Ylläoleva linkki selventää myös tätä. Kloonaaminen tarkoittaa, että kopioimme jonkin projektin koko sisällön (koodin) omalle koneellemme.
+
+Git löytyy laitoksen koneilta ja kaikista Ubuntu-asennuksista valmiiksi. Kloonaa (muista `man git` tai `git --help`!) haluamasi repositorio koneellesi ja käy vilkaisemassa sen sisältöä. Esimerkkejä Java-repositorioista on [JUnit](https://github.com/junit-team/junit) ja [Google Guava](https://github.com/google/guava).
 
 # [plan]
 
@@ -304,12 +300,6 @@ Komenna ssh-palvelimella `cat .plan`, tulostaa (näytölle) tiedoston sisällön
 
 Voit myös urkkia vieressä istuvien maailmanvalloitussuunnitelmia fingerillä. Kysy käyttäjätunnusta ja koklaa. Tämä toimii vasta kun edellisessä [public_html](#public_html) -tehtävässä on lisätty kotihakemistoon `a+x` -oikeudet.
 
-# [git]
-
-Git on erittäin hyödyllinen työkalu jota käytetään todella monella laitoksen kurssilla, sekä työelämässä. Lisäksi on olemassa palvelu nimeltä Github, jota myös käytetään hyvin laajasti. Pikakatsaus siihen mitä git ja Github ovat löytyy [täältä](http://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/). Teemme pikakurkistuksen gitin toimintaan kloonaamalla repositorion. Ylläoleva linkki selventää myös tätä. Kloonaaminen tarkoittaa, että kopioimme jonkin projektin koko sisällön (koodin) omalle koneellemme. 
-
-Git löytyy laitoksen koneilta ja kaikista Ubuntu-asennuksista valmiiksi. Kloonaa (muista `man git` tai `git --help`!) haluamasi repositorio koneellesi ja käy vilkaisemassa sen sisältöä. Esimerkkejä Java-repositorioista on [JUnit](https://github.com/junit-team/junit) ja [Google Guava](https://github.com/google/guava)
- 
 # [montako-tehtävää]
 
 Laske automatisoidusti (eli komentoriviltä), montako tehtävää tässä html-dokumentissa on.
@@ -318,4 +308,4 @@ Tarvittavat työkalut: copy-paste, tekstieditori, [grep](http://en.wikipedia.org
 
 Vinkki: kaikki rivin alussa olevat [...] -tekstipätkät merkkaavat yhtä tehtävää.
 
-> Ps. ei tarvii vielä osaa, tää oli viikon vika tehtävä!
+> PS. ei tarvii vielä osaa, tää oli viikon vika tehtävä!
