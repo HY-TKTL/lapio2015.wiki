@@ -10,6 +10,8 @@ The material here won't tell the whole story. Since we are studying computer sci
 
 If you have some feedback or comment regarding the instructors it is very welcome to Chang Rajani or Joni Salmi, chra (at) cs.helsinki.fi or josalmi (at) cs.helsinki.fi
 
+**Important** On this course we use the lapiostats system for keeping track of points. You can have a look at your own points [here](http://lapiostats.herokuapp.com/). The instructor will write up your points when he or she checks your exercises. If you notice an error in the system, let an instructor know and they'll fix it for you, or contact us with the emails above :) 
+
 Instead of numbering, tasks are named [like-this]. This way they can be unambiguously referred to and searched via web browser's search tool (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
 # [ubuntu]
