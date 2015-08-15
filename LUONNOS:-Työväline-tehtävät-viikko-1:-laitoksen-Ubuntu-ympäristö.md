@@ -245,7 +245,7 @@ Alla lyhyet ohjeet, [fuksiwikissä](http://fuksiwiki.tko-aly.fi/S%C3%A4hk%C3%B6p
 Testaa lähettämällä postia osoitteeseen, jonka ohjasit toiseen osoitteeseen.
 
 # [http]
-  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2015-ohjelmointi.mooc.fi/viikko1/) koneellemme.
+  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2015-ohjelmointi.mooc.fi/viikko1/) koneellemme. (Muista `man wget`!)
   Avaa ensin tiedosto haluamallasi tekstieditorilla (nano, gedit). Mitä huomaat? Avaa nyt sivu selaimessa komennolla `firefox <tiedoston nimi>`  (Tiedosto on luultavasti nimeltään index.html). Nyt näyttää paremmalta, mutta jotain on vieläkin hassusti.
 
   Tämä johtuu siitä, että latasimme ainoastaan sivun HTML-koodin. Kuitenkin olellinen osa nettisivuja on myös Javascript ja CSS, joita emme saaneet ladattua mukaan. Perehdymme näihin syvällisemmin ensi viikolla.
