@@ -6,6 +6,10 @@ In paja, the paja instructor marks the exercises as done (when you have done the
 
 Help is available on the Internet. In particular, department's  [IT pages](https://www.cs.helsinki.fi/en/compfac) are useful.
 
+The material here won't tell the whole story. Since we are studying computer science, online search engines are a really important part of finding information, not just on this course but on all the courses in our department. If you don't find or figure out the answer right away, don't panic, the instructors in paja will help you. Some of the exercises are really simple though, so it will be difficult for the instructor to give you a hint without spoiling the solution! 
+
+If you have some feedback or comment regarding the instructors it is very welcome to Chang Rajani or Joni Salmi, chra (at) cs.helsinki.fi or josalmi (at) cs.helsinki.fi
+
 Instead of numbering, tasks are named [like-this]. This way they can be unambiguously referred to and searched via web browser's search tool (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
 # [ubuntu]
@@ -214,6 +218,12 @@ Below are brief instructions, official help pages have lengthier guides ([univer
 
 Test by sending e-mail to the address, which you redirected to another address.
 
+
+# [http]
+Let's use the `wget` command and download the [first week of MOOC](http://2015-ohjelmointi.mooc.fi/viikko1/) to our computer (remember `man wget`!). First open the file with a text editor of your choosing (nano, gedit). What do you notice? Next open it up in the browser with the command `firefox <filename>` (the file is likely called index.html). Now it looks a bit better, but there's still something wrong.
+
+This is because we only downloaded the HTML source code of the website. Web pages also consist of Javascript and CSS, both of which we didn't download. We'll take a more in-depth look at these two in the following week.
+
 #[ssh-irc]
 
 This exercise does not actually force you to use IRC, but it’s mainly useful to people who do :)
@@ -251,6 +261,12 @@ drwx--x--x  90 skaipiai tkol     4096 2011-09-07 15:27 ..
 ```
 
 On the Department computers, and more generally on Ubuntu, the default permissions for files are `-rw-r--r--`, i.e. you have read/write permission while group and others have only read permission. Default permissions can be altered using the command [umask](http://en.wikipedia.org/wiki/Umask).
+
+# [git]
+
+Git is a very useful tool that is used on many of the department's courses, as well as in working life. In addition there's a service named Github which is also very widely used. A quick summary of what git and Github are can be found [here](http://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/). We'll take a quick peek at what git is by cloning a repository. The link about clarifies this. In the context of git, cloning is when we copy the source code of an entire project to our own machine.
+
+Git can be found on the department's computers and on all Ubuntu installations. Clone (remember `man git` or `git --help`!) a repository of your liking to your computer and have a look at it's insides. Some examples of Java-repositories are [JUnit](https://github.com/junit-team/junit) and [Google Guava](https://github.com/google/guava)
 
 # [plan]
 
