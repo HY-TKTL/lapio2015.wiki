@@ -12,6 +12,7 @@ ratkaisun!
 
 **Jos on jotain ohjaajiin liittyvää palautetta tai kommenttia, niin se on erittäin tervetullutta Chang Rajanille tai Joni Salmelle, chra (ät) cs.helsinki.fi tai josalmi (ät) cs.helsinki.fi**
 
+**TÄRKEÄÄ** käytämme pisteidenlaskuun kurssilla upeaa lapiostats järjestelmää. Omia pisteitä voi käydä kurkkaamassa [täältä](http://lapiostats.herokuapp.com/). Ohjaaja kirjaa järjestelmään pisteet kun hän tarkistaa tehtäväsi. Jos huomaat, että pisteissä on ongelmia, ota yhteyttä :)
 
 Tehtävät on numeroinnin sijaan nimetty [näin], jolloin niihin voi yksikäsitteisesti viitata ja etsiä selaimen hakutoiminnolla (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
