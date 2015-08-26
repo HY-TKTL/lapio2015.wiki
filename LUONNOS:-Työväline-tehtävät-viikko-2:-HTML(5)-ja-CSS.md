@@ -187,11 +187,11 @@ Sivullasi pitäisi olla ennestään ainakin yksi h1- ja h2-otsikko. Lisää sivu
 <h1>DOGEN MAAILMANVALLOITUSSIVU</h1>
 
 <section>
-  <h2>…</h2>
+  <h1>…</h1>
   …
 
   <section>
-    <h3>…</h3>
+    <h2>…</h2>
       …
   </section>
 
