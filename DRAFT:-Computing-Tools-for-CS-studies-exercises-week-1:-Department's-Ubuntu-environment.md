@@ -200,23 +200,11 @@ The university & CS dept offers you the following email addresses:
 
 There's webmails available at https://webmail.helsinki.fi (for university mail) and https://webmail.cs.helsinki.fi (for cs dept mail). Both mails can also be configured into Thunderbird.
 
-The task: choose how you want to redirect your email, and do so.
+The task: choose how you want to redirect your email, and do so following [the instructions](http://www.cs.helsinki.fi/o365/o365-kirje.html).
 
 1. helsinki.fi mail → username@cs.helsinki.fi mailbox (recommended),
 2. cs.helsinki.fi mail → username@mappi.helsinki.fi mailbox,
 3. or maybe all of the University of email into gmail/elsewhere?
-
-Below are brief instructions, official help pages have lengthier guides ([university](http://www.helsinki.fi/helpdesk/eng/instructions/e-mail/mail_forwarding/index.html) / [cs dept](http://www.cs.helsinki.fi/en/compfac/e-mail)).
-
-1. helsinki.fi→elsewhere: login [webmail.helsinki.fi](https://webmail.helsinki.fi) → filters → forward.
-
-    Uncheck "leave a copy", or helsinki.fi mailbox eventually fills up, and you're in trouble.
-
-2. cs.helsinki.fi→elsewhere: login [SqWebMail](https://mail.cs.helsinki.fi/sqwebmail) and insert filter.
-
-    Notice that sqwebmail may reorganize your posts in year / month / day subfolders without asking for permission, and you have to correct them manually (via Thunderbird).
-
-3. And hey! Do not make a redirection loop :)
 
 Test by sending e-mail to the address, which you redirected to another address.
 
@@ -283,7 +271,7 @@ You can try to get wind of your neighbors plans using the `finger` command, but 
 
 Calculate (in automated fashion) how many exercises there are in this HTML document.
 
-Tools to get it done: copy-paste, a text editor, grep, pipe | and wc.
+Tools to get it done: this address with `.md` appended, `curl -L`, grep, pipe | and wc.
 
 Hint: exercises are marked by the [...].
 
