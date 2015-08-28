@@ -345,7 +345,7 @@ It is best to create this script in sections. For example, the first version can
 
 Tips and ready-made solutions:
 
-- If your Ubuntu system doesn’t have the convert-function, install ImageMagick: "sudo apt-get install imagemagick".
+- If your system doesn’t have the convert-function, install ImageMagick: "sudo apt-get install imagemagick".
 - The command shift moves command line parameters to the left; $1 disappears, $2→$3, $3→$2 etc. $@ still comprises all parameters except the original $1.
 - Convert is not able to deal with multiple source and target files very well, in a human-friendly way, so you might want to create a separate for-loop where you process the image files one by one
 - The following will be useful when you’re constructing the name of the target file:
