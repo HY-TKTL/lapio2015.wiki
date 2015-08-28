@@ -292,7 +292,7 @@ Voit myös urkkia vieressä istuvien maailmanvalloitussuunnitelmia fingerillä. 
 
 Laske automatisoidusti (eli komentoriviltä), montako tehtävää tässä html-dokumentissa on.
 
-Tarvittavat työkalut: curl, tämän sivun osoite jonka perään lisätään `.md`, [grep](http://en.wikipedia.org/wiki/Grep), [putki |](http://en.wikipedia.org/wiki/Unix_pipe) ja [wc](http://en.wikipedia.org/wiki/Wc_(Unix)).
+Tarvittavat työkalut: `curl -L`, tämän sivun osoite jonka perään lisätään `.md`, [grep](http://en.wikipedia.org/wiki/Grep), [putki |](http://en.wikipedia.org/wiki/Unix_pipe) ja [wc](http://en.wikipedia.org/wiki/Wc_(Unix)).
 
 Vinkki: kaikki rivin alussa olevat [...] -tekstipätkät merkkaavat yhtä tehtävää.
 
