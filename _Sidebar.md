@@ -4,5 +4,5 @@
 * [Ohjeet](Ohjeet)
 * [Paja](Paja)
 * [Tehtävät](Tehtävät)
-  * [Viikko 1](Työväline-tehtävät-viikko-1:-laitoksen-Ubuntu-ympäristö)
+  * [Viikko 1](Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-1%3A-laitoksen-Ubuntu-ymp%C3%A4rist%C3%B6)
 * [TVT-Ajokortti](TVT-Ajokortti)
