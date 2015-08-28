@@ -1,5 +1,3 @@
-# Ohjeet
-
 Kurssilla tehdään paljon tehtäviä ja ne palautetaan ohjaajalle henkilökohtaisesti pajaan. Tehtävistä ja pajasta löydät lisätietoa ylävalikosta.
 
 Näet omat pisteesi täältä: http://lapiostats.heroku.com
