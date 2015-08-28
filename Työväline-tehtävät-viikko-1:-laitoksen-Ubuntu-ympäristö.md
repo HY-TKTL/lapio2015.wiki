@@ -215,6 +215,8 @@ Sähköpostin ohjausta.
 
 Sinulla on yliopistolla tarjolla n. seuraavat sähköpostiosoitteet:
 
+Kts. <http://fuksiwiki.tko-aly.fi/S%C3%A4hk%C3%B6postitilit>
+
 1. etu.suku@helsinki.fi (alias) → ohjautuu oletuksena tunnus@mappi.helsinki.fi
 2. tunnus@mappi.helsinki.fi (yliopisto)
 3. tunnus@cc.helsinki.fi (uusilla opiskelijoilla ei ole enää cc-tunnuksia)
