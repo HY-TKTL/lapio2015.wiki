@@ -29,6 +29,8 @@ To get the top grade 5 you need to do 95%
 
 There is no exam.
 
+You can check your exercise submission stats at http://lapiostats.heroku.com.
+
 # About the exercises
 
 You need to be able to explain your solution in detail to the instructor.
