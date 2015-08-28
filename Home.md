@@ -1,1 +1,3 @@
-Kurssisivu: http://blogs.helsinki.fi/tyovaline-2015/
+Tämä on kurssisivu. Oikealla wikistä löydät kaikki sivut. Katso ensin "Ohjeet".
+
+[https://github.com/HY-TKTL/lapio2015/wiki](linkki wikiin)
