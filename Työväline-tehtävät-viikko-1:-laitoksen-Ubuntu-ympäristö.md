@@ -211,7 +211,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 
 # [email-ohjaus]
 
-Sähköpostin ohjausta. Katso fuksiwikin ohje.
+Sähköpostin ohjausta. 
 
 Sinulla on yliopistolla tarjolla n. seuraavat sähköpostiosoitteet:
 
@@ -225,21 +225,7 @@ etu.suku -osoitteista on myös versio, jossa alkukirjaimet ovat isoja (Etu.Suku)
 
 Mappi-postille on www-käyttöliittymä [webmail.helsinki.fi](https://webmail.helsinki.fi), tktl-postille  [webmail.cs.helsinki.fi](https://webmail.cs.helsinki.fi). Molemmat postit myös aiemmin konffattiin Thunderbirdiin.
 
-**Itse tehtävä**: valitse, miten haluat ohjata postisi ja tee niin:
-
-1. helsinki.fi -postit → tunnus@cs.helsinki.fi -postilaatikkoon (suositeltu),
-2. cs.helsinki.fi -postit → tunnus@mappi.helsinki.fi -postilaatikkoon,
-3. tai ehkä kaikki yliopiston postit gmailiin/muualle?
-
-Alla lyhyet ohjeet, [fuksiwikissä](http://fuksiwiki.tko-aly.fi/S%C3%A4hk%C3%B6postitilit) linkit virallisiin ohjeisiin.
-
-1. helsinki.fiistä pois: kirjaudu [webmail.helsinki.fi](https://webmail.helsinki.fi) → filters → forward.
-
-   Rasti pois kohdasta “jätä kopio”, tai helsinki.fi -laatikkosi lopulta täyttyy ja olet pulassa.
-
-2. cs.helsinki.fiistä pois: kirjaudu [SqWebMailiin](http://mail.cs.helsinki.fi/sqwebmail) ja aseta filtteri.
-
-   Huomaa, että SqWebMail saattaa uudelleenjärjestellä postejasi vuosi/kuukausi/päivä -alikansioihin kysymättä lupaa, ja joudut korjaamaan ne käsin (Thunderbirdillä).
+**Itse tehtävä**: valitse, miten haluat ohjata postisi ja seuraa näitä [ohjeita](http://www.cs.helsinki.fi/o365/o365-kirje.html).
 
 **Ja hei! Älä tee uudelleenohjauslooppia :)**
 
