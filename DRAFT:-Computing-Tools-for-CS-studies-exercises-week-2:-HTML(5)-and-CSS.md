@@ -28,6 +28,7 @@ Test your site on your favorite browser. We recommend using Chrome/Chromium and 
 Copy following snippet as a skeleton for your site. Save it as first.html in your public_html directory. Use your favorite text editor, gedit is recommended.
 
 ```html
+<!doctype html>
 <html>
 
 <head>
@@ -101,6 +102,7 @@ Add a HTML5 [DOCTYPE](http://en.wikipedia.org/wiki/Document_type_declaration) to
 Check the results: http://html5.validator.nu. Fix mistakes! Umlauts are fixed in the next exercise.
 
 # [umlauts]
+*NB:* Do this exercise even if the umlauts work already.
 
 Fix umlauts. Hopefully in educational and enlightening way.
 
@@ -191,13 +193,13 @@ You should have at least one h1 and one h2 header at the moment. Add some sectio
 
 <section>
 
-        <h2>…</h2>
+        <h1>…</h1>
 
         …
 
         <section>
 
-                <h3>…</h3>
+                <h2>…</h2>
 
                 …
 
