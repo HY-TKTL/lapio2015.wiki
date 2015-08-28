@@ -217,17 +217,19 @@ Sinulla on yliopistolla tarjolla n. seuraavat sähköpostiosoitteet:
 
 Kts. <http://fuksiwiki.tko-aly.fi/S%C3%A4hk%C3%B6postitilit>
 
-1. etu.suku@helsinki.fi (alias) → ohjautuu oletuksena tunnus@mappi.helsinki.fi
-2. tunnus@mappi.helsinki.fi (yliopisto)
+1. etu.suku@helsinki.fi (alias) → ohjautuu oletuksena Office 365 -sähköpostijärjestelmään.
+2. tunnus@mappi.helsinki.fi (uusilla opiskelijoilla ei ole enää mappi-sähköpostilaatikkoa)
 3. tunnus@cc.helsinki.fi (uusilla opiskelijoilla ei ole enää cc-tunnuksia)
 4. etu.suku@cs.helsinki.fi (alias) → ohjautuu tunnus@cs.helsinki.fi
 5. tunnus@cs.helsinki.fi (tktl)
 
 etu.suku -osoitteista on myös versio, jossa alkukirjaimet ovat isoja (Etu.Suku)
 
-Mappi-postille on www-käyttöliittymä [webmail.helsinki.fi](https://webmail.helsinki.fi), tktl-postille  [webmail.cs.helsinki.fi](https://webmail.cs.helsinki.fi). Molemmat postit myös aiemmin konffattiin Thunderbirdiin.
+Office 365 -postille on www-käyttöliittymä <http://www.helsinki.fi/office365/>, tktl-postille  [webmail.cs.helsinki.fi](https://webmail.cs.helsinki.fi). Molemmat postit myös aiemmin konffattiin Thunderbirdiin.
 
-**Itse tehtävä**: valitse, miten haluat ohjata postisi ja seuraa [ohjeita](http://www.cs.helsinki.fi/o365/o365-kirje.html).
+**Itse tehtävä**: valitse, miten haluat ohjata postisi ja seuraa [ohjeita](http://fuksiwiki.tko-aly.fi/S%C3%A4hk%C3%B6postitilit).
+
+Myös tästä voi olla hyötyä <http://www.cs.helsinki.fi/o365/o365-kirje.html>
 
 **Ja hei! Älä tee uudelleenohjauslooppia :)**
 
