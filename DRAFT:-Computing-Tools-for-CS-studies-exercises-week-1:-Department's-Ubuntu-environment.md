@@ -74,7 +74,7 @@ Man is a browser for manual pages. It displays odd [groff-formatted](http://en.w
 
 # [ssh]
 
-Open another terminal. Do a text-based remote access to the server shell: `ssh shell.cs.helsinki.fi`. Enter password when asked. Run `ls -l`. Should look the same as the ls commands in previous exercises.
+Open another terminal. Do a text-based remote access to the server shell: `ssh shell.cs.helsinki.fi`. Enter password when asked. If you are doing this from your own computer, the correct command is `ssh <username>@shell.cs.helsinki.fi` where `<username>` is your university username. Run `ls -l`. Should look the same as the ls commands in previous exercises.
 
 On Windows you use [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/).
 
@@ -173,7 +173,7 @@ Save all the aliases into file named .bash_aliases (note the dot at the beginnin
 
 Test: open a new terminal, command `o` (also colors should appear), also try `manh nano`.
 
-> .bash_aliases is a regular text file. The dot in the beginning of the filename is due to it’s special meaning. Generally all the Linux configuration files are named this way. Lots of these files are in your home directory. Neither file browsers or “ls” show them by default, but adding “-a” parameter for the “ls” command reveals them. Try “ls -la”. Also the graphical file browser can show “hidden” dot-files: View > Show hidden files.
+> .bash_aliases is a regular text file. The dot in the beginning of the filename makes the file hidden in most normal contexts. Generally all the Linux configuration files are named this way and are hidden by default. Lots of these files are in your home directory. Neither file browsers or “ls” show them by default, but adding “-a” parameter for the “ls” command reveals them. Try “ls -la”. Also the graphical file browser can show “hidden” dot-files: View > Show hidden files.
 
 OBS. On paja computers, you need to add file .bashrc (note the dot) to your AD home directory, and into there the following line which stock Ubuntu already has (note the dot at the beginning):
 
@@ -244,8 +244,9 @@ Publish your home page on the Internet: http://cs.helsinki.fi/u/username (replac
 1. Make a new directory "public_html" in your CS home directory.
 2. Create a document "index.html" in the directory. “Hello World!” will do fine.
 3. Set the file permissions on your home directory (~), public_html and index.html so that you can see the contents of index.html when you browse to http://cs.helsinki.fi/u/username
-4. This way: files should have "go+r", directories "go+x".
-5. Probably the permissions are about right from the get go, but home directory is missing “go+x”.
+4. For settings the permissions: `man chmod`.
+5. This way: files should have "go+r", directories "go+x".
+6. Probably the permissions are about right from the get go, but home directory is missing “go+x”.
 
 [Wikipedia](http://en.wikipedia.org/wiki/Chmod) knows how to change the file permissions. Do this:
 
