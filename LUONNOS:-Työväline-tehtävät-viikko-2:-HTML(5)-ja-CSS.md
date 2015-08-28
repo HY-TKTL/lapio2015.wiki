@@ -39,6 +39,7 @@ Voit testata sivuja haluamallasi selaimella. Suosittelemme Chrome/Chromiumia tai
 Kopioi seuraava sivujesi rungoksi. Talleta kotihakemistosi public_html -hakemistoon nimellä eka.html. Käytä haluamaasi tekstieditoria, suositus on gedit.
 
 ```html
+<!doctype html>
 <html>
 <head>
 <title>Mun sivu</title>
@@ -106,6 +107,7 @@ Lisää eka.html:ään [DOCTYPE](http://en.wikipedia.org/wiki/Document_type_decl
 Validoi: http://html5.validator.nu. Korjaa virheet! Ääkkösten aiheuttaman virhe korjataan seuraavassa tehtävässä.
 
 # [ääkköset]
+Tee tämä tehtävä vaikka ääkköset toimisivatkin suoraan.
 
 Laita ääkköset toimimaan ja niin että itse tiedät mistä on kyse.
 
