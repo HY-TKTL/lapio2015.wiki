@@ -362,7 +362,7 @@ Skripti ON PARASTA tehdä osissa. Ensimmäinen versio osaa vain yhden tiedoston 
 
 Vinkkejä ja valmiita vastauksia.
 
-- Jos (miniläppärissä) ei ole convert-komentoa, asenna ImageMagick: `sudo aptitude install imagemagick`.
+- Jos omalla koneellasi ei ole convert-komentoa, asenna ImageMagick: `sudo aptitude install imagemagick`.
 - Komento shift siirtää komentoriviparametreja vasemmalle: $1 katoaa, $2→$1, $3→$2, … ja edelleen $@ koostuu kaikista parametreista paitsi alkuperäisestä $1.
 - Convert ei osaa kovin ihmisystävällisesti käsitellä useita lähde- ja kohdetiedostoja yhtä aikaa, joten kannattaa tehdä oma for-looppi, jossa prosessoit kuvat yksittäin.
 - Seuraavista on hyötyä, kun rakennat kohdetiedoston nimeä:
