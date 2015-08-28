@@ -80,7 +80,7 @@ Man on manuaalisivujen selain. Se näyttää erikoisia [groff-formatoituja](http
 
 # [ssh]
 
-Avaa toinen pääte. Ota tekstipohjainen etäyhteys palvelimelle shell: `ssh shell.cs.helsinki.fi`. Anna kysyttäessä laitoksen salasanasi. Komenna `ls -l`.
+Avaa toinen pääte. Ota tekstipohjainen etäyhteys palvelimelle shell: `ssh shell.cs.helsinki.fi`. Anna kysyttäessä laitoksen salasanasi. Jos teet tehtävää kotikoneeltasi, oikea komento on `ssh <käyttäjätunnus>@shell.cs.helsinki.fi` missä tekstin `<käyttäjätunnus>`tilalla on oma yliopiston käyttäjätunnuksesi. Komenna `ls -l`.
 
 Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
 
@@ -97,9 +97,9 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 Käytössäsi on kaksi eri kotihakemistoa.
 
 - Helsingin yliopiston (AD) kotihakemisto (mikroluokkien tietokoneilla)
-- CSFS (CS) kotihakemisto (Laitoksen Linux-palvelimet) polussa `/home/tktl-csfs/fs2/home/*kayttajatunnus*`
+- CSFS (CS) kotihakemisto (Laitoksen Linux-palvelimet) polussa `/home/tktl-csfs/fs2/home/kayttajatunnus`
 
-> Joillakin CSFS kotihakemisto saattaa sijaita myös polussa `/home/tktl-csfs/fs/home/*kayttajatunnus*`
+> Joillakin CSFS kotihakemisto saattaa sijaita myös polussa `/home/tktl-csfs/fs/home/kayttajatunnus`
 
 Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.fi/wiki/Symbolinen_linkki) CSFS kotihakemistoon komennolla `ln -s ......... ...`
 
@@ -198,7 +198,7 @@ Tallenna kaikki aliakset ad-kotihakemistoosi tiedostoon .bash_aliases (huomaa pi
 
 Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh nano`.
 
-> .bash_aliases on aivan tavallinen tekstitiedosto. Sen tiedostonimen alussa on piste johtuen tiedoston erityistarkoituksesta. Noin yleensä linuxissa kaikki konfiguraatiotiedostot ovat piste-alkuisia, ja moni niistä sijaitsee kotihakemistossasi. Tiedostoselain eikä `ls` eivät oletuksena näytä piste-alkuisia tiedostoja, mutta parametrilla `-a` ls näyttää: `ls -la`. Myös tiedostoselaimen saa näyttämään "piilotiedostot": View > Show hidden files.
+> .bash_aliases on aivan tavallinen tekstitiedosto. Sen tiedostonimen alussa oleva piste tekee tiedostosta piilotetun useissa normaaleissa käyttötilanteissa. Noin yleensä linuxissa kaikki konfiguraatiotiedostot ovat piste-alkuisia, ja moni niistä sijaitsee kotihakemistossasi. Tiedostoselain eikä `ls` eivät oletuksena näytä piste-alkuisia tiedostoja, mutta parametrilla `-a` ls näyttää: `ls -la`. Myös tiedostoselaimen saa näyttämään "piilotiedostot": View > Show hidden files.
 
 **OBS!** Laitoksen koneilla joudut vielä lisäämään kotihakemistoosi tiedoston .bashrc (huomaa piste) ja sinne seuraavan oletus-ubuntussa valmiiksi olevan rivin (huomaa piste rivin alussa): `. ~/.bash_aliases`
 
@@ -269,8 +269,9 @@ Laita testikotisivu internetiin: http://cs.helsinki.fi/u/tunnus (korvaa tunnus o
 1. Tee [**cs**-kotihakemistoosi](#kotihakemistot) uusi hakemisto `public_html`.
 2. Tee sinne tiedosto `index.html`, jonka sisältö on aluksi `moikka moi` tms.
 3. Aseta **cs-kotihakemiston**, *public_html*:n ja *index.html*:n oikeudet niin, että menemällä selaimella osoitteeseen http://cs.helsinki.fi/u/tunnus näet tiedoston index.html sisällön.
-4. Periaate: tiedostoille oikeudet `go+r`, hakemistoille `go+x`.
-5. Todennäköisesti oikeudet ovat muuten itsestään oikein, mutta cs-kotihakemistolta (~) puuttuu `go+x`.
+4. Oikeuksien asettamiseen: `man chmod`.
+5. Periaate: tiedostoille oikeudet `go+r`, hakemistoille `go+x`.
+6. Todennäköisesti oikeudet ovat muuten itsestään oikein, mutta cs-kotihakemistolta (~) puuttuu `go+x`.
 
 Oikeuksien säätämiseen ks. [Wikipedia](http://en.wikipedia.org/wiki/Chmod). Tee näin:
 - Siirry päätteessä hakemistoon **public_html**, jolloin `ls -la` näyttää kerralla kaikki tiedostot ja hakemistot, joiden oikeuksia pitää muuttaa.
@@ -305,7 +306,7 @@ Voit myös urkkia vieressä istuvien maailmanvalloitussuunnitelmia fingerillä. 
 
 Laske automatisoidusti (eli komentoriviltä), montako tehtävää tässä html-dokumentissa on.
 
-Tarvittavat työkalut: copy-paste, tekstieditori, [grep](http://en.wikipedia.org/wiki/Grep), [putki |](http://en.wikipedia.org/wiki/Unix_pipe) ja [wc](http://en.wikipedia.org/wiki/Wc_(Unix)).
+Tarvittavat työkalut: curl, tämän sivun osoite jonka perään lisätään `.md`, [grep](http://en.wikipedia.org/wiki/Grep), [putki |](http://en.wikipedia.org/wiki/Unix_pipe) ja [wc](http://en.wikipedia.org/wiki/Wc_(Unix)).
 
 Vinkki: kaikki rivin alussa olevat [...] -tekstipätkät merkkaavat yhtä tehtävää.
 
