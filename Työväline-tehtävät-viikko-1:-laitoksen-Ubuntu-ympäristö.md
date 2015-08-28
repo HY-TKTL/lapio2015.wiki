@@ -225,7 +225,7 @@ etu.suku -osoitteista on myös versio, jossa alkukirjaimet ovat isoja (Etu.Suku)
 
 Mappi-postille on www-käyttöliittymä [webmail.helsinki.fi](https://webmail.helsinki.fi), tktl-postille  [webmail.cs.helsinki.fi](https://webmail.cs.helsinki.fi). Molemmat postit myös aiemmin konffattiin Thunderbirdiin.
 
-**Itse tehtävä**: valitse, miten haluat ohjata postisi ja seuraa näitä [ohjeita](http://www.cs.helsinki.fi/o365/o365-kirje.html).
+**Itse tehtävä**: valitse, miten haluat ohjata postisi ja seuraa [ohjeita](http://www.cs.helsinki.fi/o365/o365-kirje.html).
 
 **Ja hei! Älä tee uudelleenohjauslooppia :)**
 
