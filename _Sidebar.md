@@ -1,4 +1,4 @@
-# Tietokone työvälineenä 2015
+# Tietokone työvälineenä
 
 * [Etusivu](Etusivu)
 * [Ohjeet](Ohjeet)
@@ -6,3 +6,9 @@
 * [Tehtävät](Tehtävät)
   * [Viikko 1](Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-1%3A-laitoksen-Ubuntu-ymp%C3%A4rist%C3%B6)
 * [TVT-Ajokortti](TVT-Ajokortti)
+
+# Computing Tools for CS studies
+
+* [Home](Home)
+* [Exercises]()
+  * [Week 1](Computing-Tools-for-CS-studies-exercises-week-1%3A-Department%27s-Ubuntu-environment)
