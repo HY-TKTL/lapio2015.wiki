@@ -9,6 +9,7 @@
 
 # Computing Tools for CS studies
 
-* [Home](In English)
+* [Home](Home)
+* [Instructions](In English)
 * Exercises
   * [Week 1](Computing-Tools-for-CS-studies-exercises-week-1%3A-Department%27s-Ubuntu-environment)
