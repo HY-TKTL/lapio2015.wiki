@@ -1,6 +1,6 @@
 # Tietokone työvälineenä
 
-* [Etusivu](Etusivu)
+* [Etusivu](Home)
 * [Ohjeet](Ohjeet)
 * [Paja](Paja)
 * [Tehtävät](Tehtävät)
@@ -9,6 +9,6 @@
 
 # Computing Tools for CS studies
 
-* [Home](Home)
+* [Home](In English)
 * [Exercises]()
   * [Week 1](Computing-Tools-for-CS-studies-exercises-week-1%3A-Department%27s-Ubuntu-environment)
