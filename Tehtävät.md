@@ -14,7 +14,7 @@ Ensimmäisen viikon tehtäviä on vain muutama päivä aikaa tehdä, ne ovat kui
 Tehtäviä on yhteensä suunnilleen 80, ja niistä on tehtävä 70% kurssin suorittamiseksi (arvosanalla 1). Arvosana määräytyy tehtyjen tehtävien mukaan. Arvosanaan 5 vaaditaan 95% tehtävistä. Tarkoitus on, että vaaditun määrän (70%) tehtävistä saa helposti tehtyä, ja arvosanaan 5 joutuu vähän tsemppaamaan.
 
 Tehtävät:
-Laitoksen Ubuntu-ympäristö (deadline 2.9. / 3.9. )
-HTML5 + CSS (deadline 9.9. / 10.9. )
-Linux etäyhteydet & shell skriptit (deadline 16.9. / 17.9. )
-Taulukkolaskenta ja LaTeX (deadline 23.9. / 24.9. )
+ - Laitoksen Ubuntu-ympäristö (deadline 2.9. / 3.9. )
+ - HTML5 + CSS (deadline 9.9. / 10.9. )
+ - Linux etäyhteydet & shell skriptit (deadline 16.9. / 17.9. )
+ - Taulukkolaskenta ja LaTeX (deadline 23.9. / 24.9. )
