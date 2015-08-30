@@ -7,3 +7,7 @@ Pajassa voi olla ruuhkaa. Muista, että deadline-päivänä pajaan on tultava ke
 HUOM: pajan päivystysajat vaihtelevat viikottain.
 
 Ensimmäisen viikon pajapäivystysajat tämän kurssin suhteen ovat:
+
+|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
+|:--------|:------|:----------|:------|:--------|
+|12-14 | 14-18 | 10-16 | 10-16 | 14-18 |
