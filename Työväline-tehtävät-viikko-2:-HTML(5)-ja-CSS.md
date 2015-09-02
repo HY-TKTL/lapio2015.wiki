@@ -1,6 +1,8 @@
 # HUOM! TÄRKEÄÄÄ!!!
 
-Kurssin toisen viikon tehtävät. Ne ovat luonteeltaan keveämpiä kuin ekan viikon tehtävät. **TEE TEHTÄVÄ CSFS kotihakemistoon.** Pääset CSFS-kotihakemistoon viime viikon symbolisen linkin kautta tai kirjautumalla jollekin etäpalvelimista tunnus@cs käyttäjällä. `ssh -l tunnus@cs shell.cs.helsinki.fi`
+Kurssin toisen viikon tehtävät. Ne ovat luonteeltaan keveämpiä kuin ekan viikon tehtävät. **TEE TEHTÄVÄ CSFS kotihakemistoon.** Pääset CSFS-kotihakemistoon viime viikon symbolisen linkin kautta tai kirjautumalla jollekin etäpalvelimista tunnus@cs käyttäjällä. `ssh -l tunnus@cs shell.cs.helsinki.fi`.
+
+Laitoksen etäpalvelimet asennettiin uudestaan viikon 36 aikana, jonka seurauksena kaikki palvelimet käyttävät oletuksena AD-kotihakemistoja. Päästäksesi jatkossa kirjautumaan suoraan CS-tunnuksilla / CS-kotihakemistoon kirjaudu sisään käyttäen käyttäjätunnusta `tunnus@cs`.
 
 # Itse tehtävät
 
