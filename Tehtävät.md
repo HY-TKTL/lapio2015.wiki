@@ -3,9 +3,10 @@
 Tehtävät julkaistaan viimeistään keskiviikkoisin (paitsi ekalla viikolla perjantaina). Tehtävät on jaettu neljään viikottaiseen teemaan.
 
 Palautukset:
-**KV-OPISKELIJAT**: maanantai kello 18
-**PARILLISET**: keskiviikko kello 16:00
-**PARITTOMAT**: torstai kello 16:00
+
+- **KV-OPISKELIJAT**: perjantai kello 16:00
+- **PARILLISET**: keskiviikko kello 16:00
+- **PARITTOMAT**: torstai kello 16:00
 
 Jos et tiedä oletko parillinen vai pariton, niin häpeä syvästi sitä, ettet ollut aloitusluennolla. Parillisuus tai parittomuus määräytyy opiskelijanumerosi viimeisen numeron perusteella.
 
