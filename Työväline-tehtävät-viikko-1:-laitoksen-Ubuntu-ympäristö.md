@@ -129,6 +129,8 @@ Lisää satunnaisiin windows-tarpeisiin kätevä etäwindows käynnistimeksi.
 
 Uusissa Ubuntuissa omien käynnistimien tekeminen on [ihanan (tai siis järjettömän) vaikeaa](https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles). Laitoksella toimii  suoraan lopussa kerrottu gnome-desktop-item-edit -komento. Huom. luomasi käynnistin menee työpöydälle, josta se pitää vielä lisätä Unity-käynnistimeksi.
 
+**HUOM!** **Älä suorita** laitoksen koneilla mitään komentoa joka alkaa komennolla `sudo`. sudo-komennolla yritetään suorittaa toista komentoa järjestelmänvalvojan oikeuksin. Sinulla ei ole näitä oikeuksia, ja jokaisesta yrityksestä lähtee viesti väärinkäyttöyrityksestä ylläpidolle.
+
 Mainion skaalautuvan Windows-kuvakkeen käynnistintä varten saat täältä: http://www.cs.helsinki.fi/u/skaipiai/windows.svg
 
 # [gedit]
