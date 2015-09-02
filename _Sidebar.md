@@ -5,6 +5,7 @@
 * [Paja](Paja)
 * [Tehtävät](Tehtävät)
   * [Viikko 1](Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-1%3A-laitoksen-Ubuntu-ymp%C3%A4rist%C3%B6)
+  * [Viikko 2](Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-2%3A-HTML(5)-ja-CSS)
 * [TVT-Ajokortti](TVT-Ajokortti)
 
 # Computing Tools for CS studies
