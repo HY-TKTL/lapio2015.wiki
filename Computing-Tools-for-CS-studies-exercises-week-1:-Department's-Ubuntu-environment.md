@@ -214,7 +214,7 @@ Let's use the `wget` command and download the [first week of MOOC](http://2015-o
 
 This is because we only downloaded the HTML source code of the website. Web pages also consist of Javascript and CSS, both of which we didn't download. We'll take a more in-depth look at these two in the following week.
 
-# [ssh-irc]
+#a[ssh-irc]
 
 This exercise does not actually force you to use IRC, but it’s mainly useful to people who do :)
 
