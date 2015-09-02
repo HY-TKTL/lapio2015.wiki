@@ -443,7 +443,10 @@ Tehtävät loppui. Ennen kuin huudat ohjaajan tarkastamaan tehtävät:
 
 
 
-# [http-telnet] (Tällä tehtävällä voit korvata jonkin toisen tehtävän, tehtävää ei lasketa kurssin viikottaiseen  maksimipistemäärään.)
+# [http-telnet] 
+
+Tällä tehtävällä voit korvata jonkin toisen tehtävän, tehtävää ei lasketa kurssin viikottaiseen  maksimipistemäärään.
+
 Hupitehtävä: lataa eka.html laitoksen internetistä telnet-ohjelmalla.
 
 Komenna seuraava päätteessä. Pitää olla nopea, tai laitoksen www-palvelin katkaisee yhteyden, joten copy-pastea telnet-komennon jälkeen syötettävät kaksi riviä tekstieditoriin, korvaa tunnus ja kopioi leikepöydälle. Tilaisuuden tullen pastea päätteeseen!
