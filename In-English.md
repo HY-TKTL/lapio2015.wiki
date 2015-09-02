@@ -42,14 +42,14 @@ You need to be able to explain your solution in detail to the instructor.
 
 # Returning the exercises
 
-On the deadline day: come to paja with your completed exercises by 6PM and take a place in the line returning can take 2 hours or more
+On the deadline day: come to paja with your completed exercises by 2PM and take a place in the line returning can take 2 hours or more
 
 A clever student comes to return the exercises before the deadline, and does not have to wait that long.
 Exercises
 
- - Department’s Ubuntu environment (deadline Mon 8.9. @ 18:00)
- - HTML5 + CSS (deadline Mon 15.9. @ 18:00)
- - Linux remote connections and shell scripting (deadline Mon 22.9. @ 18:00)
- - Spreadsheets and latex (deadline Mon 29.9. @ 18:00)
+ - Department’s Ubuntu environment (deadline Fri 11.9. @ 16:00)
+ - HTML5 + CSS (deadline Fri 18.9. @ 16:00)
+ - Linux remote connections and shell scripting (deadline Fri 25.9. @ 16:00)
+ - Spreadsheets and latex (deadline Fri 2.10. @ 16:00)
 
-If you have any questions, feel free to contact me at chra (ät) cs.helsinki.fi or josalmi@cs.helsinki.fi
+If you have any questions, feel free to contact us at chra (ät) cs.helsinki.fi or josalmi@cs.helsinki.fi
