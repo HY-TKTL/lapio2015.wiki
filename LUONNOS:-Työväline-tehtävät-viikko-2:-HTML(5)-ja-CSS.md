@@ -414,7 +414,7 @@ Tehtävät loppui. Ennen kuin huudat ohjaajan tarkastamaan tehtävät:
     (Google image search ei ole lähde)
 4. Myös [otsikkorakenne](http://gsnedders.html5.org/outliner/) kannattaa tarkistaa. KIITOS!
 
-Seuraavilla tehtävillä voit korvata jonkin toisen tämän viikon tehtävän, tehtäviä ei lasketa kurssin viikottaiseen  maksimipistemäärään. Tekemällä molemmat tehtävät voit siis korvata kaksi tehtävää tältä viikolta.
+**Seuraavilla tehtävillä voit korvata jonkin toisen tämän viikon tehtävän, tehtäviä ei lasketa kurssin viikottaiseen  maksimipistemäärään. Tekemällä molemmat tehtävät voit siis korvata kaksi tehtävää tältä viikolta.**
 
 # [http-ssi] 
 
