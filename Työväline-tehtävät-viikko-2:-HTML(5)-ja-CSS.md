@@ -61,13 +61,14 @@ Tervetuloa Dogen maailmanvalloitussivulle! Voit kirjoittaa tähän mitä itse ha
 
 # [html-chmod] 
 
+** HUOM! Tee tehtävät CSFS-kotihakemistoon!**
+
 Laita eka.html näkymään internetiin: http://cs.helsinki.fi/u/tunnus (tunnus on sinun käyttäjätunnuksesi). Tämä tehtiin jo tehtävässä [public_html]!
 
 Paitsi: lisänä [public_html] -tehtävään, haluamme
 
 1. index.html-tiedoston pois tieltä:
 
-    - `cd ~/public_html`
     - `mv index.html vanha_index.html`
 
 2. public_html -hakemiston hakemistolistauksen näkyviin internetiin:
