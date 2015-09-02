@@ -13,6 +13,12 @@ Paja / lab
 Exercises will be done at paja (lab), where instructors help and mark the exercises as done.
 
 There will be paja every day. Come any time you like. Also the Finnish first year students will be there, they’re fun to chat with for sure!
+
+Paja times for the first week (week 36):
+
+|Monday|Tuesday|Wednesday|Thursday|Friday|
+|:--------|:------|:----------|:------|:--------|
+|12-14 (B221)| 14-18 (B221) | 10-16 (BK107) | 10-16 (BK107) | 14-18 (B221) |
  
 # About the course
 
