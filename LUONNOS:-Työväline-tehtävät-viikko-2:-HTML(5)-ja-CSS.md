@@ -285,23 +285,6 @@ Lisää vielä toka.html:ään taulukko (table), jossa luettelet listaamiesi kis
 
 Taulukot ovat hyödyllisiä taulukoitavalle datalle. Ne eivät ole hyödyllisiä ulkoasun asemointiin. Taulukkodatan tunnistaa siitä, että kullekin sarakkeelle (ja riville) keksii otsakkeen. Tässä otsakkeet ovat yllä luetellut roboeläin-ominaisuudet. Laita otsakkeet th-elementteihin.
 
-# [http-telnet] 
-
-Hupitehtävä: lataa eka.html laitoksen internetistä telnet-ohjelmalla.
-
-Komenna seuraava päätteessä. Pitää olla nopea, tai laitoksen www-palvelin katkaisee yhteyden, joten copy-pastea telnet-komennon jälkeen syötettävät kaksi riviä tekstieditoriin, korvaa tunnus ja kopioi leikepöydälle. Tilaisuuden tullen pastea päätteeseen!
-
-```
-telnet cs.helsinki.fi 80
-GET /u/tunnus/eka.html HTTP/1.1
-Host: www.cs.helsinki.fi
-(2x enter)
-```
-
-Siistiäkö? No on! Näin www-selain hakee sivut. Nyt voit tehdä oman www-selaimen!
-
-Ps. oikeasti jos haluat hakea http-sivuja komentorivillä, käytä [curlia](http://curl.haxx.se/) tai [wgetiä](http://www.gnu.org/software/wget/).
-
 # [html-nav] 
 
 Lisää eka.html:n alkuun (body-elementin ensimmäiseksi sisällöksi) nav-elementti ("navigaatiopalkki"), ja sen sisällöksi linkit (a-elementit) sivuston muille sivuille (eka.html, toka.html). Eli näin:
@@ -457,3 +440,21 @@ Tehtävät loppui. Ennen kuin huudat ohjaajan tarkastamaan tehtävät:
 3. Tarkista käyttämiesi kuvien / videoiden **julkaisuluvat**! 
     (Google image search ei ole lähde)
 4. Myös [otsikkorakenne](http://gsnedders.html5.org/outliner/) kannattaa tarkistaa. KIITOS!
+
+
+
+# [http-telnet] (Tällä tehtävällä voit korvata jonkin toisen tehtävän, tehtävää ei lasketa kurssin viikottaiseen  maksimipistemäärään.)
+Hupitehtävä: lataa eka.html laitoksen internetistä telnet-ohjelmalla.
+
+Komenna seuraava päätteessä. Pitää olla nopea, tai laitoksen www-palvelin katkaisee yhteyden, joten copy-pastea telnet-komennon jälkeen syötettävät kaksi riviä tekstieditoriin, korvaa tunnus ja kopioi leikepöydälle. Tilaisuuden tullen pastea päätteeseen!
+
+```
+telnet cs.helsinki.fi 80
+GET /u/tunnus/eka.html HTTP/1.1
+Host: www.cs.helsinki.fi
+(2x enter)
+```
+
+Siistiäkö? No on! Näin www-selain hakee sivut. Nyt voit tehdä oman www-selaimen!
+
+Ps. oikeasti jos haluat hakea http-sivuja komentorivillä, käytä [curlia](http://curl.haxx.se/) tai [wgetiä](http://www.gnu.org/software/wget/).
