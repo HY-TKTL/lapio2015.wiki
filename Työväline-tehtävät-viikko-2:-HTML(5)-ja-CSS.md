@@ -2,6 +2,8 @@
 
 Kurssin toisen viikon tehtävät. Ne ovat luonteeltaan keveämpiä kuin ekan viikon tehtävät. **TEE TEHTÄVÄ CSFS kotihakemistoon.** Pääset CSFS-kotihakemistoon viime viikon symbolisen linkin kautta tai kirjautumalla jollekin etäpalvelimista tunnus@cs käyttäjällä. `ssh -l tunnus@cs shell.cs.helsinki.fi`
 
+# Itse tehtävät
+
 Työvälineessä tehdään [HTML5-standardin](http://en.wikipedia.org/wiki/HTML5) mukaiset sivut. HTML5 on ihana ja toimii nykyisin jopa mobiiliselaimissa.
 
 Työvälineessä ei enää tehdä [XHTML-standardin](http://en.wikipedia.org/wiki/XHTML) mukaista sivustoa. Tästä seuraa, että (HTML5-) sivut kelpaavat helpommin ja lähes virheellisinä validaattorille. Tästä edelleen seuraa, että saatat alkaa tehdä sekavasti rakennettuja sivuja, koska validaattori ei pakota siisteyteen. Ei hätää, ohjaaja pakottaa! Sivujen HTML-koodin tulee olla järkevästi ryhmitettyä ja sisennettyä.
