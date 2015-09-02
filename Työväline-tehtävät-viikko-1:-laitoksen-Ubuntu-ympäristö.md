@@ -250,10 +250,6 @@ Testaa lähettämällä postia osoitteeseen, jonka ohjasit toiseen osoitteeseen.
 
 2. Tee `.bash_aliases` -tiedostoon alias irc, joka ottaa laitokselle (melkki.cs.helsinki.fi) ssh-yhteyden ja ajaa suoraan komennon `screen -dr`. ssh-komento vaatii parametrin `-t`, jotta se suostuu avaamaan screenin "pseudo-tty":lle (ks. man ssh).
 
-> BONUS: Tämä suorastaan huutaa vastakappaletta laitoksen päähän! Lisää koneelle, jossa irk-skriinisi on päällä (melkki.cs.helsinki.fi) cron-rivi, joka käynnistää irk-skriinin automaattisesti aina uudelleenkäynnistyksen (reboot) yhteydessä. Screen-komento vaatii hieman [taikaoptioita](http://linux.fi/wiki/Screen), jotta se suostuu käynnistymään päättömänä, eli cronin käynnistämänä.
-
-**Ps.** poista cron-rivi, jos et irkkaa. Tehtävä ei varsinaisesti pakota irkkaamaan, mutta tehtävästä on hyötyä lähinnä irkkaajille :)
-
 # [public_html]
 
 Laita testikotisivu internetiin: http://cs.helsinki.fi/u/tunnus (korvaa tunnus omallasi). Ks. [laitoksen ohjeet](http://www.cs.helsinki.fi/tietotekniikka/kotisivu-laitoksen-palvelimella) (mutta älä noudata niitä).
