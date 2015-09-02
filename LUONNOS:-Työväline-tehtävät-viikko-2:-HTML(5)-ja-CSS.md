@@ -217,7 +217,7 @@ Mutta! Nyt aiempi CSS-tyyli h1-otsikoille meni rikki, koska kaikki otsikot ovat 
 
 # [html-footer] 
 
-Lisää sivun loppuun (section-elementtien ulkopuolelle) footer-elementti (alatunniste), jonka sisällöksi "❤ DOGEN työväline-sivu 2014 ❤" tms. Ks. [footer- ja muiden elementtien merkitys](http://diveintohtml5.info/semantics.html#new-elements).
+Lisää sivun loppuun (section-elementtien ulkopuolelle) footer-elementti (alatunniste), jonka sisällöksi "❤ DOGEN työväline-sivu 2015 ❤" tms. Ks. [footer- ja muiden elementtien merkitys](http://diveintohtml5.info/semantics.html#new-elements).
 
 # [html-time] 
 
@@ -299,33 +299,6 @@ Lisää eka.html:n alkuun (body-elementin ensimmäiseksi sisällöksi) nav-eleme
 Lisää myös nav-elementille css-tyylit niin, että nav-elementillä on hieman tummempi tausta (kuin body-elementillä) ja hieman [paddingia](http://htmldog.com/guides/css/beginner/margins/), jotta tummennetun taustan reuna on sopusuhtainen. Bonus: poista nav-elementiltä marginaalit niin, että se alkaa heti sivun vasemmasta yläreunasta.
 
 Ps. jos tarkistat tämän tehtävän jälkeen [HTML5 outlinerilla](http://gsnedders.html5.org/outliner/) otsikkorakenteen, on ilmestynyt mystinen untitled section. Mistä on kyse?
-
-# [http-ssi] 
-
-Seuraavaksi haluamme navigointilinkit myös toka.html:ään, mutta! Ei oo mitään järkeä ylläpitää samaa sisältöä usealla sivulla. Kun lisäät uuden sivun sivustoon (kolmas.html), joudut päivittämään kaikki vanhat sivut. Sivun lisäyksen kuuluu olla [O(1), ei O(n)](http://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/).
-
-Teemme tempun. Siirrä nav-elementti (sisältöineen) uuteen tiedostoon nav.html. Lisää eka.html:ään kohtaan, jossa nav-elementti oli, seuraava rivi:
-
-`<!--#include virtual="nav.html"-->`
-
-Kaikille sivuille joilla käytät [SSI #include](http://en.wikipedia.org/wiki/Server_Side_Includes) -komentoa (eka.html, toka.html, kolmas.html …), pitää lisätä *suoritusoikeus* sinulle:
-
-`chmod u+x eka.html`
-
-Lisää include-komento ja x-oikeudet myös toka.html:lle sekä mahdollisille muille sivustosi sivuille.
-
-> Jos ei toimi, jatka seuraavasti:
-> &nbsp;
-
->   1. Vaihda {eka,toka,…}.html tiedostopäätteeksi .shtml. Toimiiko?
-
->   2. Jos ei toimi, lisää hakemistoon tiedosto .htaccess sisällöllä:
-
->       `AddHandler server-parsed .shtml`
-
->   3. Jos ei edelleenkään toimi, tarkista x-oikeudet ja raportoi ohjaajalle.
-
-*<!-- normaalisti tämä on HTML-kommentti, jota selain ei renderöi näkyviin -->, mutta www-palvelin tulkitsee #-alkuiset kommentit SSI-komennoiksi, jos html-tiedostolla on suoritusoikeus (u+x). Tästä seuraa, että SSI-komennot toimivat vain www-palvelimen kautta; jos avaat html-tiedoston suoraan selaimeen (tiedostojärjestelmästä), SSI ei toimi.*
 
 # [css-nav] 
 
@@ -441,11 +414,36 @@ Tehtävät loppui. Ennen kuin huudat ohjaajan tarkastamaan tehtävät:
     (Google image search ei ole lähde)
 4. Myös [otsikkorakenne](http://gsnedders.html5.org/outliner/) kannattaa tarkistaa. KIITOS!
 
+Seuraavilla tehtävillä voit korvata jonkin toisen tämän viikon tehtävän, tehtäviä ei lasketa kurssin viikottaiseen  maksimipistemäärään. Tekemällä molemmat tehtävät voit siis korvata kaksi tehtävää tältä viikolta.
 
+# [http-ssi] 
+
+Seuraavaksi haluamme navigointilinkit myös toka.html:ään, mutta! Ei oo mitään järkeä ylläpitää samaa sisältöä usealla sivulla. Kun lisäät uuden sivun sivustoon (kolmas.html), joudut päivittämään kaikki vanhat sivut. Sivun lisäyksen kuuluu olla [O(1), ei O(n)](http://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/).
+
+Teemme tempun. Siirrä nav-elementti (sisältöineen) uuteen tiedostoon nav.html. Lisää eka.html:ään kohtaan, jossa nav-elementti oli, seuraava rivi:
+
+`<!--#include virtual="nav.html"-->`
+
+Kaikille sivuille joilla käytät [SSI #include](http://en.wikipedia.org/wiki/Server_Side_Includes) -komentoa (eka.html, toka.html, kolmas.html …), pitää lisätä *suoritusoikeus* sinulle:
+
+`chmod u+x eka.html`
+
+Lisää include-komento ja x-oikeudet myös toka.html:lle sekä mahdollisille muille sivustosi sivuille.
+
+> Jos ei toimi, jatka seuraavasti:
+> &nbsp;
+
+>   1. Vaihda {eka,toka,…}.html tiedostopäätteeksi .shtml. Toimiiko?
+
+>   2. Jos ei toimi, lisää hakemistoon tiedosto .htaccess sisällöllä:
+
+>       `AddHandler server-parsed .shtml`
+
+>   3. Jos ei edelleenkään toimi, tarkista x-oikeudet ja raportoi ohjaajalle.
+
+*<!-- normaalisti tämä on HTML-kommentti, jota selain ei renderöi näkyviin -->, mutta www-palvelin tulkitsee #-alkuiset kommentit SSI-komennoiksi, jos html-tiedostolla on suoritusoikeus (u+x). Tästä seuraa, että SSI-komennot toimivat vain www-palvelimen kautta; jos avaat html-tiedoston suoraan selaimeen (tiedostojärjestelmästä), SSI ei toimi.*
 
 # [http-telnet] 
-
-Tällä tehtävällä voit korvata jonkin toisen tehtävän, tehtävää ei lasketa kurssin viikottaiseen  maksimipistemäärään.
 
 Hupitehtävä: lataa eka.html laitoksen internetistä telnet-ohjelmalla.
 
