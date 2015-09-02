@@ -140,7 +140,7 @@ Laita ääkköset toimimaan ja niin että itse tiedät mistä on kyse.
 
     Ääkköset voi korjata kahdella tavalla:
 
-      1. [.htaccess](http://www.charset.org/), jonka voi laittaa vaikka hakemistoon ~/public_html, jolloin se pätee kaikkiin html-dokumentteihisi laitoksen www-palvelimella
+      1. [.htaccess](http://www.charset.org/), jonka voi laittaa vaikka CSFS-kotihakemistoon public_html -kansioon, jolloin se pätee kaikkiin html-dokumentteihisi laitoksen www-palvelimella
       2. [meta charset](http://diveintohtml5.info/semantics.html#encoding), joka täytyy laittaa jokaiseen html-dokumenttiin erikseen
       3. (oikeasti on myös [lisää vaihtoehtoja](http://en.wikipedia.org/wiki/Character_encodings_in_HTML))
 
