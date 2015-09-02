@@ -40,7 +40,7 @@ Voit testata sivuja haluamallasi selaimella. Suosittelemme Chrome/Chromiumia tai
 
 # [html-eka] 
 
-Kopioi seuraava sivujesi rungoksi. Talleta kotihakemistosi public_html -hakemistoon nimellä eka.html. Käytä haluamaasi tekstieditoria, suositus on gedit.
+Kopioi seuraava sivujesi rungoksi. Talleta **CSFS-**kotihakemistosi public_html -hakemistoon nimellä eka.html. Käytä haluamaasi tekstieditoria, suositus on gedit.
 
 ```html
 <html>
@@ -61,7 +61,7 @@ Tervetuloa Dogen maailmanvalloitussivulle! Voit kirjoittaa tähän mitä itse ha
 
 # [html-chmod] 
 
-** HUOM! Tee tehtävät CSFS-kotihakemistoon!**
+**HUOM! Tee tehtävät CSFS-kotihakemistoon!**
 
 Laita eka.html näkymään internetiin: http://cs.helsinki.fi/u/tunnus (tunnus on sinun käyttäjätunnuksesi). Tämä tehtiin jo tehtävässä [public_html]!
 
