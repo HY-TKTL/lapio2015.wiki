@@ -9,7 +9,7 @@ Työvälineessä ei enää tehdä [XHTML-standardin](http://en.wikipedia.org/wik
 1. Tiedostopääte .html→.xhtml (tai [.htaccess](http://httpd.apache.org/docs/current/howto/htaccess.html) "AddType application/xhtml+xml .html")
 2. `<!doctype html>` → `<!DOCTYPE html>` (tai ei doctypea ollenkaan)
 3. `<html lang="fi">` → `<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fi">`
-4. HTML5-validaattori: http://html5.validator.nu/
+4. (X)HTML5-validaattori: http://html5.validator.nu/
 
 HTML5:n tärkeät uutuudet ([lyhyesti](http://en.wikipedia.org/wiki/HTML5#Differences_from_HTML.C2.A04.01_and_XHTML.C2.A01.x) tai [pitkästi](http://diveintohtml5.info/)):
 
