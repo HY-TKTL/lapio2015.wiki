@@ -28,7 +28,6 @@ Test your site on your favorite browser. We recommend using Chrome/Chromium and 
 Copy following snippet as a skeleton for your site. Save it as first.html in your public_html directory. Use your favorite text editor, gedit is recommended.
 
 ```html
-<!doctype html>
 <html>
 
 <head>
@@ -226,7 +225,7 @@ Oh but! Now the previous CSS styling for h1 headings broke, because all headings
 
 # [html-footer] 
 
-Add a footer element to the end, outside the section elements but inside the body element. The content could be something like “❤ Awesome computer tools website 2013 by Johnny Boy ❤”. You do not need to copy that, you can write whatever you like. Check the [semantics of the footer (and other elements)](http://diveintohtml5.info/semantics.html#new-elements).
+Add a footer element to the end, outside the section elements but inside the body element. The content could be something like “❤ Awesome computer tools website 2015 by Doge ❤”. You do not need to copy that, you can write whatever you like. Check the [semantics of the footer (and other elements)](http://diveintohtml5.info/semantics.html#new-elements).
 
 # [html-time] 
 
@@ -294,23 +293,6 @@ Add a table into second.html, where you list the properties of your cat/worm com
 
 Tables are good for tabular data. They are bad for hacking layout. You can recognize data as tabular, if there's a natural header for each column (and row). Here the headers are the properties you are describing. Put the table headers into th element.
 
-# [http-telnet] 
-
-Funtask: load first.html from internet with telnet.
-
-Type following in terminal. You have to be fast, or cs dept's www server time-disconnects you. Copy-paste might work (but note that you have to replace username below).
-
-```
-telnet cs.helsinki.fi 80
-
-GET /u/username/first.html HTTP/1.1
-Host: www.cs.helsinki.fi
-(2x enter)
-```
-
-Coolio? Yes! This is the protocol www browser uses to get pages. Now you can make your own www browser, good luck!
-
-Nb. if you need to get pages/stuff from internet via command line and in real life, use [curl](http://curl.haxx.se/) or [wget](http://www.gnu.org/software/wget/).
 
 # [html-nav] 
 
@@ -328,29 +310,6 @@ Add a nav element to the beginning of first.html (just after <body> tag). This w
 
 Also add css styles to nav elements, so that nav has slightly darker background than around it. And some [padding](http://htmldog.com/guides/css/beginner/margins/), so that the width of darkened background around text looks good. Bonus: remove margin from nav element, so that it begins at the very top-left corner of page.
 
-# [http-ssi] 
-
-Next step would be to add this navigation area to other pages of your site (second.html etc), but! That makes no sense, you don't want to maintain same navigational content on several pages. When you add more pages to your site (third.html maybe), you'd have to update all old pages. Adding pages should be [O(1), not O(n)](http://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/).
-
-We'll do a trick. Move the nav element (with it's content) to a new file named nav.html. In first.html, where the nav element was, add this line:
-
-`<!--#include virtual="nav.html"-->`
-
-Add execution permissions to first.html, and every other page where you will be using this [SSI #include](http://en.wikipedia.org/wiki/Server_Side_Includes) directive:
-
-`chmod u+x first.html`
-
-Add the include directive and x permissions to *second.html*, and any other pages you have.
-
-HOP. We noted that with most, this works just fine, but with some not. If it doesn't work, continue as follows:
-
-1. Change {first,second,…}.html file extension to .shtml. Does it work now?
-2. If not, create a file .htaccess containing:
-
-    `AddHandler server-parsed .shtml`
-3. If it still won't work, check x permissions and report to instructor.
-
-> `<!--  normally this is an HTML comment, which the browser won't render visible -->`, but www server interprets comments starting with # as SSI directives, if the html file has execution permissions (+x). From this follows that SSI directives only work when you open the pages via web server; if you open the html files directly into web browser (via file system), SSI directives will not work.
 
 # [css-nav] 
 
@@ -435,3 +394,50 @@ HELLO. Excersises have ended. Before you yell paja pony to come and validate:
 1. [Check indentation](http://en.wikipedia.org/wiki/Indent_style). Computer scientists indent everything, always.
 2. [Validate your page](http://html5.validator.nu/). Ponies will not accept invalid code.
 3. Also [document outline](http://gsnedders.html5.org/outliner/) is worth checking out. THANKYOU!
+
+# Substitutive assignments
+
+**By completing the following assignments you can substitute one of the assignments listed above. These assignments are not counted to the weeks maximum assignment count. So completing both assignments you can substitute two assignments above (one each).**
+
+# [http-ssi] 
+
+Next step would be to add this navigation area to other pages of your site (second.html etc), but! That makes no sense, you don't want to maintain same navigational content on several pages. When you add more pages to your site (third.html maybe), you'd have to update all old pages. Adding pages should be [O(1), not O(n)](http://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/).
+
+We'll do a trick. Move the nav element (with it's content) to a new file named nav.html. In first.html, where the nav element was, add this line:
+
+`<!--#include virtual="nav.html"-->`
+
+Add execution permissions to first.html, and every other page where you will be using this [SSI #include](http://en.wikipedia.org/wiki/Server_Side_Includes) directive:
+
+`chmod u+x first.html`
+
+Add the include directive and x permissions to *second.html*, and any other pages you have.
+
+HOP. We noted that with most, this works just fine, but with some not. If it doesn't work, continue as follows:
+
+1. Change {first,second,…}.html file extension to .shtml. Does it work now?
+2. If not, create a file .htaccess containing:
+
+    `AddHandler server-parsed .shtml`
+3. If it still won't work, check x permissions and report to instructor.
+
+> `<!--  normally this is an HTML comment, which the browser won't render visible -->`, but www server interprets comments starting with # as SSI directives, if the html file has execution permissions (+x). From this follows that SSI directives only work when you open the pages via web server; if you open the html files directly into web browser (via file system), SSI directives will not work.
+
+
+# [http-telnet] 
+
+Funtask: load first.html from internet with telnet.
+
+Type following in terminal. You have to be fast, or cs dept's www server time-disconnects you. Copy-paste might work (but note that you have to replace username below).
+
+```
+telnet cs.helsinki.fi 80
+
+GET /u/username/first.html HTTP/1.1
+Host: www.cs.helsinki.fi
+(2x enter)
+```
+
+Coolio? Yes! This is the protocol www browser uses to get pages. Now you can make your own www browser, good luck!
+
+Nb. if you need to get pages/stuff from internet via command line and in real life, use [curl](http://curl.haxx.se/) or [wget](http://www.gnu.org/software/wget/).
