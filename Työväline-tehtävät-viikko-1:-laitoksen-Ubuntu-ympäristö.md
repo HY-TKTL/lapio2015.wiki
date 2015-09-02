@@ -196,15 +196,15 @@ Tee seuraavat aliakset (apukomennot). Ks. `help alias` tai internetistä. Esim. 
 
 # [alias-2]
 
-Tallenna kaikki aliakset ad-kotihakemistoosi tiedostoon .bash_aliases (huomaa piste alussa). Komento `alias` listaa nykyiset aliakset, niin voit kopioida. Tallennetut aliakset toimivat jatkossa kaikissa päätteissä joita käytät. Joudut kuitenkin määrittämään asetukset erikseen laitoksen ssh palvelimille.
+Tallenna kaikki aliakset ad-kotihakemistoosi tiedostoon .bash_aliases (huomaa piste alussa). Komento `alias` listaa nykyiset aliakset, niin voit kopioida. Tallennetut aliakset toimivat jatkossa kaikissa päätteissä joita käytät. Joudut kuitenkin määrittämään asetukset erikseen laitoksen ssh palvelimille. **Seuraa tehtävän loppupäässä olevia ohjeita jos `alias` ei toimi.**
 
 Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh nano`.
 
 > .bash_aliases on aivan tavallinen tekstitiedosto. Sen tiedostonimen alussa oleva piste tekee tiedostosta piilotetun useissa normaaleissa käyttötilanteissa. Noin yleensä linuxissa kaikki konfiguraatiotiedostot ovat piste-alkuisia, ja moni niistä sijaitsee kotihakemistossasi. Tiedostoselain eikä `ls` eivät oletuksena näytä piste-alkuisia tiedostoja, mutta parametrilla `-a` ls näyttää: `ls -la`. Myös tiedostoselaimen saa näyttämään "piilotiedostot": View > Show hidden files.
 
-**OBS!** Laitoksen koneilla joudut vielä lisäämään kotihakemistoosi tiedoston .bashrc (huomaa piste) ja sinne seuraavan oletus-ubuntussa valmiiksi olevan rivin (huomaa piste rivin alussa): `. ~/.bash_aliases`
+**OBS!** Laitoksen koneilla joudut vielä lisäämään kotihakemistoosi tiedoston .bashrc (huomaa piste) ja sinne seuraavan oletus-ubuntussa valmiiksi olevan rivin (huomaa piste rivin alussa): `. ~/.bash_aliases`. **Joudut avaamaan uuden terminaalin jotta muutokset tulevat voimaan.**
 
-**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää CSFS-kotihakemistoon lisätä .bash_aliases ja lisäksi vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bash_aliases"`
+**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää kotihakemistoon lisätä .bash_aliases ja lisäksi vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa): `. "$HOME/.bash_aliases"`. **Joudut avata uuden etäyhteyden jotta muutokset tulevat voimaan.**
 
 > Lisää tietoa yllä OBS-sivutusta aiheesta (login- ja non-login-shell).
 >
