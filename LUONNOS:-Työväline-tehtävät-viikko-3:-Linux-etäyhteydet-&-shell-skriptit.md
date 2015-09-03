@@ -1,3 +1,9 @@
+# TVT-ajokortti
+
+Tutustu [TVT-ajokortti](TVT-ajokortti) -sivuun ja tarkista vähintäänki seuraavat tenttipäivät. Tehtäviä kannattaa alkaa tehdä heti, jotta kokeen voi suorittaa mahdollisimman nopeasti.
+
+# Viikko 3
+
 Jos teet tehtäviä kotikoneella TAI IHAN MUUTENKIN, kannattaa taas pitää tehtäväpäiväkirjaa, johon kirjaat lopulliset komennot & kommentit. Tehtävät voi mahdollisesti tarkastaa päiväkirjasta, niin ei tarvii 
 
 - raahata kotikonetta kouluun
