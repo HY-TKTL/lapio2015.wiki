@@ -11,9 +11,7 @@ Tee Moodlessa näin:
    - Tee osion lähtötasotesti.
    - Perehdy lähtötasotestin tekemisen jälkeen toimintaohjeisiin siitä, kuinka sinun kannattaa opiskella em. osio.
 
-VASTA KUN olet läpäissyt kaikki lähtötasotestit, voit ilmoittautua näyttökokeeseen.
-
-Huomaa: lähtötasotestin pistemäärät otetaan huomioon näyttökokeessa, joten lähtötasotestit kannattaa suorittaa huolella! Voit saada lähtötasotesteistä yhteensä jopa 10 % “bonusta” näyttökokeeseen.
+Huomaathan, että lähtötasotestien läpäisy on edellytys kurssin suorittamiselle! Kun olet suorittanut kunkin viiden osion lähtötasotestin vähintään 70% pistemäärällä maksimista (14/20 pistettä), linkki näyttökokeeseen ilmestyy tämän etusivun loppuun. Näyttökoe suoritetaan valvotussa tilaisuudessa tietokoneluokassa. Lähtötasotestin pistemäärät otetaan huomioon näyttökokeessa, joten lähtötasotestit kannattaa suorittaa huolella! Voit saada lähtötasotesteistä yhteensä jopa 100 pistettä bonusta näyttökokeeseen.
 
 
 Ohjeita näyttökokeeseen löytyy flammasta <https://flamma.helsinki.fi/portal/units/matlu?_nfpb=true&_pageLabel=P9806621561360920311893&contentId=HY288319&placeId=HY288147&lang=fi>
