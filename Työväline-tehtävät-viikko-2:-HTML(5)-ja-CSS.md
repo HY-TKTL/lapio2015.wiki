@@ -424,6 +424,11 @@ Tehtävät loppui. Ennen kuin huudat ohjaajan tarkastamaan tehtävät:
     (Google image search ei ole lähde)
 4. Myös [otsikkorakenne](http://gsnedders.html5.org/outliner/) kannattaa tarkistaa. KIITOS!
 
+# TVT-ajokortti
+
+Tutustu [TVT-ajokortti](TVT-ajokortti) -sivuun ja tarkista vähintäänki seuraavat tenttipäivät. Tehtäviä kannattaa alkaa tehdä heti, jotta kokeen voi suorittaa mahdollisimman nopeasti. **HUOM! Tämä ei ole Tietokone työvälineenä -kurssin tehtävä.**
+
+
 # Korvaavat tehtävät
 
 **Seuraavilla tehtävillä voit korvata jonkin toisen tämän viikon tehtävän, tehtäviä ei lasketa kurssin viikottaiseen  maksimipistemäärään. Tekemällä molemmat tehtävät voit siis korvata kaksi tehtävää tältä viikolta.**
