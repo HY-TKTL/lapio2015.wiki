@@ -1,3 +1,7 @@
+# TVT-ajokortti
+
+Tutustu [TVT-ajokortti](TVT-ajokortti) -sivuun ja tarkista vähintäänki seuraavat tenttipäivät. Tehtäviä kannattaa alkaa tehdä heti, jotta kokeen voi suorittaa mahdollisimman nopeasti.
+
 # HUOM! TÄRKEÄÄÄ!!!
 
 Kurssin toisen viikon tehtävät. Ne ovat luonteeltaan keveämpiä kuin ekan viikon tehtävät. **TEE TEHTÄVÄ CSFS kotihakemistoon.** Pääset CSFS-kotihakemistoon viime viikon symbolisen linkin kautta tai kirjautumalla jollekin etäpalvelimista tunnus@cs käyttäjällä. `ssh -l tunnus@cs shell.cs.helsinki.fi`.
