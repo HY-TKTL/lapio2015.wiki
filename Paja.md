@@ -11,3 +11,9 @@ Ensimmäisen viikon pajapäivystysajat tämän kurssin suhteen ovat:
 |Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
 |:--------|:------|:----------|:------|:--------|
 |12-14 | 14-18 | 10-16 (BK107) | 10-16 (BK107) | 14-18 |
+
+Toinen viikko:
+
+|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
+|:--------|:------|:----------|:------|:--------|
+|12-20 | 16-18 | 10-16 (BK107) | 10-16 (BK107) | 14-18 |
