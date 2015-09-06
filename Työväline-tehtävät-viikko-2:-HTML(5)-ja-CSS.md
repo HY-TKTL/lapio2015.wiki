@@ -308,6 +308,8 @@ Lisää eka.html:n alkuun (body-elementin ensimmäiseksi sisällöksi) nav-eleme
 
 Lisää myös nav-elementille css-tyylit niin, että nav-elementillä on hieman tummempi tausta (kuin body-elementillä) ja hieman [paddingia](http://htmldog.com/guides/css/beginner/margins/), jotta tummennetun taustan reuna on sopusuhtainen. Bonus: poista nav-elementiltä marginaalit niin, että se alkaa heti sivun vasemmasta yläreunasta.
 
+Lisää navigaatipalkki myös toka.html -sivulle. Voit halutessa helpottaa työtä seuraamalla [HTML-SSI](#HTML-SSI) -tehtävän ohjeita.
+
 Ps. jos tarkistat tämän tehtävän jälkeen [HTML5 outlinerilla](http://gsnedders.html5.org/outliner/) otsikkorakenteen, on ilmestynyt mystinen untitled section. Mistä on kyse?
 
 # [css-nav] 
@@ -320,7 +322,7 @@ Teemme ovelan [CSS-tempun](http://www.mstudiostalk.com/2008/03/11/pure-css-to-di
 
 1. Lisää jokaisen sivun (eka.html, toka.html) body-elementtiin id-attribuutti, jossa sivun nimi: `<body id="eka">`
 
-2. Lisää sitten nav.html:ään jokaiseen a-elementtiin class-attribuutti samalla nimellä  ("eka", "toka").
+2. Lisää sitten molempien sivujen navigaatiopalkin jokaiseen a-elementtiin class-attribuutti samalla nimellä  ("eka", "toka").
 
 3. Lopuksi lisää tyylit.css:ään CSS-valitsimet, jotka täsmäävät kaikkiin (a-)elementteihin, joiden class-attribuutti on sama kuin body-elementin id-attribuutti
 
@@ -330,7 +332,7 @@ Teemme ovelan [CSS-tempun](http://www.mstudiostalk.com/2008/03/11/pure-css-to-di
     }
     ```
 
-Nyt uuden sivun lisäys (kolmas.html, …) on yhä vakioaikainen operaatio, mutta sivun lisäämisen nav.html:ään lisäksi vaatii yllä tehdyt kolme erillistä muokkausta.
+Nyt uuden sivun lisäys (kolmas.html, …) on helpohkoa, mutta sivun lisäämisen nav.html:ään lisäksi vaatii yllä tehdyt kolme erillistä muokkausta sekä jokaisen sivun navigaatiopalkin päivittämistä.
 
 # [javascript-nav] 
 
