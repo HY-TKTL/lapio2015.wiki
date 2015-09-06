@@ -308,6 +308,8 @@ Add a nav element to the beginning of first.html (just after <body> tag). This w
 </nav>
 ```
 
+Add navigation bar to second.html page also. This can be done easily by following the instructions of [http-ssi](#http-ssi) assignment. You could also manually copy the navigation element to the second.html but adding new pages would be hard since you'd have to update all existing pages navigation bars.
+
 Also add css styles to nav elements, so that nav has slightly darker background than around it. And some [padding](http://htmldog.com/guides/css/beginner/margins/), so that the width of darkened background around text looks good. Bonus: remove margin from nav element, so that it begins at the very top-left corner of page.
 
 
