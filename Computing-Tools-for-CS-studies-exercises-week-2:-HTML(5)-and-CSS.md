@@ -319,9 +319,7 @@ Finally we finalize your navigational links. Basic user interface guidelines dic
 
 If the nav element would be copied to every page of your site (instead of just nav.html), you could easily but painfully add the hillight to every page. It's also possible to do highlightation with SSI, but not reasonably, since SSI only has conditional statements (if), no looping statement (for). SSI is not [Turing complete](http://lemire.me/blog/archives/2011/03/08/breaking-news-htmlcss-is-turing-complete/).
 
-We do a clever [CSS trick](http://www.mstudiostalk.com/2008/03/11/pure-css-to-display-the-active-page-in-the-navigation/). Just follow instructions.
-
-Now adding new pages (third.html, …) is a constant-time operation. It does require three separate edits (into different files), but that we'll just live with.
+We do a clever [CSS trick](http://www.mstudiostalk.com/2008/03/11/pure-css-to-display-the-active-page-in-the-navigation/). Just follow instructions. If you didn't complete the [http-ssi](#http-ssi) assignment you need to update all existing pages navigation bars. 
 
 # [javascript-nav] 
 
