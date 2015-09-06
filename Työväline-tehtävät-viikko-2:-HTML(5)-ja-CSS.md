@@ -308,7 +308,7 @@ Lisää eka.html:n alkuun (body-elementin ensimmäiseksi sisällöksi) nav-eleme
 
 Lisää myös nav-elementille css-tyylit niin, että nav-elementillä on hieman tummempi tausta (kuin body-elementillä) ja hieman [paddingia](http://htmldog.com/guides/css/beginner/margins/), jotta tummennetun taustan reuna on sopusuhtainen. Bonus: poista nav-elementiltä marginaalit niin, että se alkaa heti sivun vasemmasta yläreunasta.
 
-Lisää navigaatipalkki myös toka.html -sivulle. Voit halutessa helpottaa työtä seuraamalla [HTML-SSI](#HTML-SSI) -tehtävän ohjeita.
+Lisää navigaatipalkki myös toka.html -sivulle. Voit halutessa helpottaa työtä seuraamalla [HTTP-SSI](#http-ssi) -tehtävän ohjeita.
 
 Ps. jos tarkistat tämän tehtävän jälkeen [HTML5 outlinerilla](http://gsnedders.html5.org/outliner/) otsikkorakenteen, on ilmestynyt mystinen untitled section. Mistä on kyse?
 
