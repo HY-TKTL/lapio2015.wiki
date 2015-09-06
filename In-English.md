@@ -19,6 +19,12 @@ Paja times for the first week (week 36):
 |Monday|Tuesday|Wednesday|Thursday|Friday|
 |:--------|:------|:----------|:------|:--------|
 |12-14 (B221)| 14-18 (B221) | 10-16 (BK107) | 10-16 (BK107) | 14-18 (B221) |
+
+Second week:
+
+|Monday|Tuesday|Wednesday|Thursday|Friday|
+|:--------|:------|:----------|:------|:--------|
+|12-20 | 16-18 | 10-16 (BK107) | 10-16 (BK107) | 14-18 |
  
 # About the course
 
