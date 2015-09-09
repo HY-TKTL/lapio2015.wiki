@@ -316,15 +316,15 @@ Komennot! Cron-taulua voi muokata komennolla `crontab -e`, mutta se on vaarallin
 
 Lokitiedosto: Tee cronia varten skripti, joka lisää [aikaleiman](http://www.cyberciti.biz/faq/linux-unix-formatting-dates-for-display/) [eli päivämäärä ja kellonaika] ja tekstin “Cron ajettu” [tiedoston loppuun](http://en.wikipedia.org/wiki/Redirection_(computing)), esim. ~/bakup.log.  
 
-Suosittelemme tekemään näin: luo oma crontab-tiedosto, esim. "~/kron.tab". Lisää sinne rivi, joka suorittaa toimivaksi testatun Lokitiedosto -komennon kerran minuutissa. Ota se käyttöön komennolla `crontab ~/kron.tab`. Jos ei tulostu mitään, meni läpi! Ks. [cron-tiedoston](http://en.wikipedia.org/wiki/Cron) käyttöhjeet internetistä. Nykyisen cron-taulun näkee komennolla `crontab -l`.
+Suosittelemme tekemään näin: luo oma crontab-tiedosto, esim. "~/kron.tab". Lisää sinne rivi, joka suorittaa toimivaksi testatun Lokitiedosto -komennon kerran 30 minuutissa. Ota se käyttöön komennolla `crontab ~/kron.tab`. Jos ei tulostu mitään, meni läpi! Ks. [cron-tiedoston](http://en.wikipedia.org/wiki/Cron) käyttöhjeet internetistä. Nykyisen cron-taulun näkee komennolla `crontab -l`.
 
-> **HUOM.** Cron-taulut ovat konekohtaisia. Jos teet tehtävää omalla koneella, kaikki on hyvin. Mutta laitoksen koneella huomio, että cron-taulu asennetaan sille koneelle jolle olet kirjautunut (esim. dhp-56). Jos vaihdat konetta, cron-taulu on taas tyhjä ja lisäksi aiempi cron-taulu jää päälle edelliselle koneelle. Kannattaa operoida cronia koneella shell.cs.helsinki.fi.
+> **HUOM.** Cron-taulut ovat konekohtaisia. Jos teet tehtävää omalla koneella, kaikki on hyvin. Mutta laitoksen koneella huomio, että cron-taulu asennetaan sille koneelle jolle olet kirjautunut (esim. dhp-56). Jos vaihdat konetta, cron-taulu on taas tyhjä ja lisäksi aiempi cron-taulu jää päälle edelliselle koneelle. Kannattaa operoida cronia koneella users.cs.helsinki.fi.
 
 # [cron-delete]
 
-**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät `users.cs.helsinki.fi` palvelimella.** 
 
-Ohjaajan läsnäollessa poista käytöstä höpsö kerran minuutissa tiedostoon kirjoittava cronisi. Jos haluat tehdä omaan käyttöön croneja, voit tehdä ne myöhemmin.
+Ohjaajan läsnäollessa poista käytöstä höpsö kerran 30 minuutissa tiedostoon kirjoittava cronisi. Jos haluat tehdä omaan käyttöön croneja, voit tehdä ne myöhemmin.
 
 # [bash-thumb]
 
