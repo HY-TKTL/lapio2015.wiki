@@ -308,7 +308,7 @@ Tallenna scripts-hakemistoon, anna suoritusoikeus ja testaa esimerkiksi komennol
 
 # [cron]
 
-**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät jollakin laitoksen palvelimista.** 
+**Jos teet tehtäviä laitoksella niin tee seuraavat tehtävät `users.cs.helsinki.fi` palvelimella.** 
 
 Tässä tehtävässä tehdään oma cron. Cron-tauluun voidaan laittaa ohjelmia ajautumaan säännöllisesti! Lue ensin tehtävänanto ja huomautukset ennen kuin lähdet tekemään.
 
