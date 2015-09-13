@@ -25,7 +25,12 @@ Second week:
 |Monday|Tuesday|Wednesday|Thursday|Friday|
 |:--------|:------|:----------|:------|:--------|
 |12-20 (B221)| 16-18 (B221)| 10-16 (BK107) | 10-16 (BK107) | 14-18 (B221)|
- 
+
+Third week: 
+
+|Monday|Tuesday|Wednesday|Thursday|Friday|
+|:--------|:------|:----------|:------|:--------|
+|12-20 (B221) | 14-16 (B221) | 10-16 (BK107) | 10-16 (BK107) | 12-18 (B221) |
 # About the course
 
 Worth 1 study point
