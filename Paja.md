@@ -17,3 +17,9 @@ Toinen viikko:
 |Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
 |:--------|:------|:----------|:------|:--------|
 |12-20 | 16-18 | 10-16 (BK107) | 10-16 (BK107) | 14-18 |
+
+Kolmas viikko:
+
+|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
+|:--------|:------|:----------|:------|:--------|
+|12-20 | 14-16 | 10-16 (BK107) | 10-16 (BK107) | 12-18 |
