@@ -16,3 +16,5 @@
 * Exercises
   * [Week 1](Computing-Tools-for-CS-studies-exercises-week-1%3A-Department%27s-Ubuntu-environment)
   * [Week 2](Computing-Tools-for-CS-studies-exercises-week-2%3A-HTML(5)-and-CSS)
+  * [Week 2](Computing-Tools-for-CS-studies-exercises-week-3%3A-Remote-access-%26-shell-scripts-in-Linux)
+Remote-access-&-shell-scripts-in-Linux
