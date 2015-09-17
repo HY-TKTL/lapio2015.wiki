@@ -247,6 +247,6 @@ Viime viikolla oli pari vaarallista tehtävää. Nyt teillä pyörii ajelehtivia
 2. Tarkista että et ole jättänyt cronia lojumaan
 3. Tarkista vielä onko wget-images -skriptin jäljiltä jäänyt ylimääräisiä giganttisia hakemistoja. Jos on, niin poista ne.
 
-Työvälineen blogiin julkaistaan vielä vikan deadlinen jälkeen **tarkistuslista kirjatuista pisteistä**, joten pysy kuulolla!
+Tarkista pisteesi <https://lapiostats.herokuapp.com> ja kerro ohjaajalle jos niissä on jotain pielessä. Voit laittaa asiasta myös sähköpostia.
 
 Hyvää syksyn jatkoa ja paljon tsemppiä muihin opintoihin!
