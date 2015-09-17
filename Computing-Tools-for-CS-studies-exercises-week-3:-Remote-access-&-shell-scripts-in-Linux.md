@@ -1,7 +1,3 @@
-Työväline 2013 exercises 3/4
-
-Advanced Computer Tools exercises week 3: Remote access & shell scripts in Linux
-
 It is recommended to keep task journal about final commands you used & comments about the exercises so that you remember something when instructor asks you questions about how you did the exercises. Thank you!
 
 Linux remote access
@@ -299,7 +295,7 @@ Log file: You should write a script for the cron that appends (adds to the end) 
 
 Recommended workflow: create your own crontab file, for example "~/kron.tab". You should add a row to your kron.tab that executes your Log file script once a minute. It comes into use with the command `crontab ~/kron.tab`. If it prints nothing, it went through! Check the cron manual from the internet! You can see the current crontab with the commant `crontab -l`.
 
-> NOTE. Crontabs are per-computer. If you are doing this exercise with your home computer or laptop, everything is fine. BUT if you are using department’s workstations you should take into account that the crontab is installed on the workstation you are logged into (the computer itself). If you change workstations, crontab is empty again AND your previous crontab is still running on the previous workstation. If you do not have another computer to use, put your crontab to the shell.cs.helsinki.fi!
+> NOTE. Crontabs are per-computer. If you are doing this exercise with your home computer or laptop, everything is fine. BUT if you are using department’s workstations you should take into account that the crontab is installed on the workstation you are logged into (the computer itself). If you change workstations, crontab is empty again AND your previous crontab is still running on the previous workstation. **If you do not have another computer to use, put your crontab to the `users.cs.helsinki.fi`**!
 
 # [cron-delete]
 
