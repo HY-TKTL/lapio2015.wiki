@@ -23,3 +23,10 @@ Kolmas viikko:
 |Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
 |:--------|:------|:----------|:------|:--------|
 |12-20 | 14-16 | 10-16 (BK107) | 10-16 (BK107) | 12-18 |
+
+Neljäs viikko
+
+
+|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
+|:--------|:------|:----------|:------|:--------|
+|16-20 |00 | 10-16 (BK107) | 10-16 (BK107) | 12-18 |
