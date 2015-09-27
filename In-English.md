@@ -35,6 +35,20 @@ Third week:
 |12-20 (B221) | 14-16 (B221) | 10-16 (BK107) | 10-16 (BK107) | 12-18 (B221) |
 
 
+Fourth week:
+
+|Monday|Tuesday|Wednesday|Thursday|Friday|
+|:--------|:------|:----------|:------|:--------|
+|12-14 and 16-20 (B221) | No paja | 10-16 (BK107) | 10-16 (BK107) | 12-18 (B221) |
+
+
+Last week:
+
+|Monday|Tuesday|Wednesday|Thursday|Friday|
+|:--------|:------|:----------|:------|:--------|
+|12-20 (B221) | 14-18 (B221) | 10-16 (BK107) | 10-16 (BK107) | 12-18 (B221) |
+
+
 
 # About the course
 
